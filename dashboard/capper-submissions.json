@@ -111,6 +111,25 @@
       "result": "PENDING",
       "sourcePriceType": "AUTHOR_LISTED_HISTORICAL",
       "note": "Forward paper tracking only; author-listed odds are not a verified currently executable quote."
+    },
+    {
+      "id": "2026-11-28-stuckey-delaware-moneyline",
+      "capperId": "stuckey",
+      "sport": "NCAAF",
+      "event": "Jacksonville State Gamecocks at Delaware Blue Hens",
+      "selection": "Delaware moneyline (−140 or better)",
+      "market": "Moneyline",
+      "odds": -140,
+      "sourceUrl": "https://www.actionnetwork.com/ncaaf/college-football-best-bets-today-afternoon-predictions-picks-usc-vs-ucla-more-saturday-november-28",
+      "postedAtUTC": "2026-11-28T10:05:00Z",
+      "observedAtUTC": "2026-11-28T17:32:39Z",
+      "eventStartUTC": "2026-11-28T20:30:00Z",
+      "bestBetEvidence": "Action Network's Nov. 28 college football best bets article identifies Delaware ML at -140 or better as “Stuckey's Spot” and credits Stuckey in the pick section. The article was updated at 5:05 a.m. ET before the 3:30 p.m. ET kickoff. Paper entry uses the listed -140 threshold.",
+      "approvalStatus": "APPROVED",
+      "reviewedBy": "assistant-public-source-review-2026-11-28",
+      "result": "PENDING",
+      "sourcePriceType": "AUTHOR_LISTED_NOT_EXECUTABLE",
+      "note": "Paper only; track as eligible at -140 or better, not as a claim that this price remains executable."
     }
   ]
 }
