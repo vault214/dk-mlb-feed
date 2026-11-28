@@ -92,6 +92,25 @@
       "odds": 1700,
       "sourceUrl": "https://www.actionnetwork.com/nfl/week-11-nfl-player-props-sean-koerner-best-bets-parlays-for-sunday",
       "bestBetEvidence": "Koerner's bylined Sunday props article explicitly lists a Jameis Winston anytime touchdown at +1700 at DraftKings in its own pick section."
+    },
+    {
+      "id": "2026-11-28-dellera-jared-mccain-over14p5",
+      "capperId": "dellera",
+      "sport": "NBA",
+      "event": "Oklahoma City Thunder at Milwaukee Bucks",
+      "selection": "Jared McCain OVER 14.5 points",
+      "market": "Player points",
+      "odds": -112,
+      "sourceUrl": "https://www.actionnetwork.com/nba/nba-best-bets-for-wizards-vs-magic-rockets-vs-sixers-more-saturday-november-28",
+      "postedAtUTC": "2026-11-28T15:47:00Z",
+      "observedAtUTC": "2026-11-28T17:30:47Z",
+      "eventStartUTC": "2026-11-29T01:00:00Z",
+      "bestBetEvidence": "Action Network's Nov. 28 NBA best bets article credits Joe Dellera and explicitly lists Jared McCain Over 14.5 Points at -112. Article was published before the 8:00 p.m. ET Thunder–Bucks tip; this is a paper entry at the publisher-listed price.",
+      "approvalStatus": "APPROVED",
+      "reviewedBy": "assistant-public-source-review-2026-11-28",
+      "result": "PENDING",
+      "sourcePriceType": "AUTHOR_LISTED_HISTORICAL",
+      "note": "Forward paper tracking only; author-listed odds are not a verified currently executable quote."
     }
   ]
 }
