@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
-  "updatedAtUTC": "2026-11-30T02:57:51.078141+00:00",
+  "updatedAtUTC": "2026-11-30T03:24:39.871772+00:00",
   "scanDateET": "2026-11-29",
   "scanHealth": "OK",
-  "lastSuccessfulSourceScanUTC": "2026-11-30T02:57:51.078141+00:00",
+  "lastSuccessfulSourceScanUTC": "2026-11-30T03:24:39.871772+00:00",
   "sourceStatus": [
     {
       "capperId": "koerner",
       "provider": "GoogleNewsRSS",
       "status": "OK",
       "freshLeads": 4,
-      "checkedAtUTC": "2026-11-30T02:57:51.078141+00:00",
+      "checkedAtUTC": "2026-11-30T03:24:39.871772+00:00",
       "errors": []
     },
     {
@@ -18,7 +18,7 @@
       "provider": "GoogleNewsRSS",
       "status": "OK",
       "freshLeads": 13,
-      "checkedAtUTC": "2026-11-30T02:57:51.078141+00:00",
+      "checkedAtUTC": "2026-11-30T03:24:39.871772+00:00",
       "errors": []
     },
     {
@@ -26,7 +26,7 @@
       "provider": "GoogleNewsRSS",
       "status": "OK",
       "freshLeads": 6,
-      "checkedAtUTC": "2026-11-30T02:57:51.078141+00:00",
+      "checkedAtUTC": "2026-11-30T03:24:39.871772+00:00",
       "errors": []
     },
     {
@@ -34,7 +34,7 @@
       "provider": "GoogleNewsRSS",
       "status": "OK",
       "freshLeads": 0,
-      "checkedAtUTC": "2026-11-30T02:57:51.078141+00:00",
+      "checkedAtUTC": "2026-11-30T03:24:39.871772+00:00",
       "errors": []
     },
     {
@@ -42,7 +42,7 @@
       "provider": "VSiN",
       "status": "OK",
       "freshLeads": 0,
-      "checkedAtUTC": "2026-11-30T02:57:51.078141+00:00",
+      "checkedAtUTC": "2026-11-30T03:24:39.871772+00:00",
       "errors": []
     }
   ],
@@ -150,6 +150,28 @@
     },
     {
       "capperId": "stuckey",
+      "title": "College Football Picks, Prediction: Stuckey\u2019s Week 13 Bets for Vanderbilt vs Tennessee, Ohio State vs Michigan - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPS3dLbGhsTGRqS3VLUTVmUFdxRmZHc3BSOXdZUjJjeUx5T3MxUWwwcm5sbGlHajBkZ0lSTnpGZGd6T1FuTlc5MFNfT1hqT3NRXzdNdFlBS1JfTGN4UlBvSTVqemcxSkxfQkU0T0FoMnNJczBlSjJfdFNNal9oMnltNkRQUWt5ekRPaVJwM2RhLS1MZVRsZFQ0T1d2a0NhMnd5MU5PYnVHOVBVVnVYa3hXRnhhaGNVUDVsM282OU01bjhHNGhiVUxXUEtNV2dyWDE1WUJhSzZzZlE2RnFta1NWMEJNcw?oc=5",
+      "published": "Sat, 28 Nov 2026 14:48:00 GMT",
+      "publishedAtUTC": "2026-11-28T14:48:00+00:00",
+      "sports": [
+        "NFL",
+        "NCAAF"
+      ],
+      "authorInHeadline": true,
+      "status": "UNVERIFIED_DISCOVERY_ONLY",
+      "candidateBestBet": true,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-11-27T21:11:55.590235+00:00"
+    },
+    {
+      "capperId": "stuckey",
       "title": "Commanders vs Cardinals Predictions, Picks, NFL Odds, Week 12 Inactives - Action Network",
       "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeUQtRGU5Q3RUTmkwbzhKS0JHSVUxMVhRLW5mSEpDWmlOVFA4R043ZUNKV1dLcjJDYy0ybGRRMl9UN0hTeE92WHRRb085cG44dUdlbTMxSWRjbDVwSFJ6dXlWcUNxQ3B2TTVBb2tweVhRcHl1YXF1M19TTk5TeTlvN1hMMXRDT09CTlFxbDgxa29PWTZVQWwyWFMtSDJuaWVxQnRQZmlMU2hIaFdxenlCcGgyYmFLOVZ5QVNuMHl3?oc=5",
       "published": "Sun, 29 Nov 2026 21:25:00 GMT",
@@ -189,28 +211,6 @@
         "reviewer approval"
       ],
       "firstSeenUTC": "2026-11-29T20:27:21.741656+00:00"
-    },
-    {
-      "capperId": "stuckey",
-      "title": "College Football Picks, Prediction: Stuckey\u2019s Week 13 Bets for Vanderbilt vs Tennessee, Ohio State vs Michigan - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPS3dLbGhsTGRqS3VLUTVmUFdxRmZHc3BSOXdZUjJjeUx5T3MxUWwwcm5sbGlHajBkZ0lSTnpGZGd6T1FuTlc5MFNfT1hqT3NRXzdNdFlBS1JfTGN4UlBvSTVqemcxSkxfQkU0T0FoMnNJczBlSjJfdFNNal9oMnltNkRQUWt5ekRPaVJwM2RhLS1MZVRsZFQ0T1d2a0NhMnd5MU5PYnVHOVBVVnVYa3hXRnhhaGNVUDVsM282OU01bjhHNGhiVUxXUEtNV2dyWDE1WUJhSzZzZlE2RnFta1NWMEJNcw?oc=5",
-      "published": "Sat, 28 Nov 2026 14:48:00 GMT",
-      "publishedAtUTC": "2026-11-28T14:48:00+00:00",
-      "sports": [
-        "NFL",
-        "NCAAF"
-      ],
-      "authorInHeadline": true,
-      "status": "UNVERIFIED_DISCOVERY_ONLY",
-      "candidateBestBet": true,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-11-27T21:11:55.590235+00:00"
     },
     {
       "capperId": "stuckey",
@@ -426,6 +426,27 @@
     },
     {
       "capperId": "dellera",
+      "title": "Denver Nuggets vs Utah Jazz Prediction, Odds, NBA Cup Picks -- Friday, November 27 - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX1A3MUVHMDVVRXBsZ0p1UkZscTcwb1c5eHIwZmlSNkRzaFdoYUxjd0wyelFlQmdZTVNyc2NDQ2RRVkFkbWd6RENxZHFxRy10RUNZTkFENGFsSWNadU1HQlFJSEVjV0duakJVYlNuQXNnZ3FERmpubjd2Y25iRVF4cDBQaU8xX1dnRm45UDVEWlhsMzU2N3V0UmRkWkRuOVpaY2NUd3ViSHFjaTlFdk5YazNZVFlBZw?oc=5",
+      "published": "Fri, 27 Nov 2026 15:47:00 GMT",
+      "publishedAtUTC": "2026-11-27T15:47:00+00:00",
+      "sports": [
+        "NBA"
+      ],
+      "authorInHeadline": false,
+      "status": "AUTHOR_UNCONFIRMED",
+      "candidateBestBet": true,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-11-27T21:11:55.590235+00:00"
+    },
+    {
+      "capperId": "dellera",
       "title": "Lakers vs. Spurs Odds & Betting Predictions November 28, 2026 - Action Network",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb21KdV9rbGhCSmFMWFl0VF9aMXFEUVNwZzR2VktwbUZKRGRmbmp2dTk2RWlJYWxGTzZPcWZjNlZ1VTZ6UWRhTkRVN2FlTE9DLUUzaUxXdkFuWHJmM1RqckFJeFJXeVExajJfVlJqNk9WMWxWNzhBY2Z6N2tXOHk1Qk9xYy1tZ3c3ak5rSDNGQQ?oc=5",
       "published": "Fri, 27 Nov 2026 08:00:00 GMT",
@@ -447,10 +468,31 @@
     },
     {
       "capperId": "dellera",
-      "title": "Denver Nuggets vs Utah Jazz Prediction, Odds, NBA Cup Picks -- Friday, November 27 - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX1A3MUVHMDVVRXBsZ0p1UkZscTcwb1c5eHIwZmlSNkRzaFdoYUxjd0wyelFlQmdZTVNyc2NDQ2RRVkFkbWd6RENxZHFxRy10RUNZTkFENGFsSWNadU1HQlFJSEVjV0duakJVYlNuQXNnZ3FERmpubjd2Y25iRVF4cDBQaU8xX1dnRm45UDVEWlhsMzU2N3V0UmRkWkRuOVpaY2NUd3ViSHFjaTlFdk5YazNZVFlBZw?oc=5",
-      "published": "Fri, 27 Nov 2026 15:47:00 GMT",
-      "publishedAtUTC": "2026-11-27T15:47:00+00:00",
+      "title": "NBA Best Bets for Knicks vs Heat, Pacers vs 76ers, More (Friday, November 27) - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOXzVOdDZiQ1RrWWhWM0lYSnpHdTRLYTFTRlh2MDItNGVPdmtxMGN2VW5WYktxc0NsR3BpUm1jNDZnNTB4a0lwdWJRQ3l6bExiN1RMOUNTenY2R2Vqa2JyaFVDWWpnTkZnWEFDNXFIaXE4czVGNUVKMkFQb1NZTXFDd3pHQ05CakxQZ3JSOWlkRlpCZWRTcDhfYnBRX1N4U2tnU2YxSm4xazFXdw?oc=5",
+      "published": "Fri, 27 Nov 2026 17:12:00 GMT",
+      "publishedAtUTC": "2026-11-27T17:12:00+00:00",
+      "sports": [
+        "NBA"
+      ],
+      "authorInHeadline": false,
+      "status": "AUTHOR_UNCONFIRMED",
+      "candidateBestBet": true,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-11-27T21:11:55.590235+00:00"
+    },
+    {
+      "capperId": "dellera",
+      "title": "Miami Heat vs New York Knicks Prediction, Pick, NBA Cup Odds -- Friday, November 27 - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU0U4bjFsS2xCM3lfR2hTTnRfcXNWVHYtRzNMNVJqa3pwN29QQ01BZ3dpMTdCemZMVS1nUGkwbUFxb0pNZ0hTQXNzQkRaVEhPUUJ3UEMxRHlMMDYtWXh6ZndIZlpSTGN0YUNHb1hZbDBPMU5PXzN3cDFsWGNGM0R0SDFlcXQxanhacEw2amVQWEpfVklETlZxUFBB?oc=5",
+      "published": "Fri, 27 Nov 2026 14:54:00 GMT",
+      "publishedAtUTC": "2026-11-27T14:54:00+00:00",
       "sports": [
         "NBA"
       ],
@@ -486,48 +528,6 @@
         "reviewer approval"
       ],
       "firstSeenUTC": "2026-11-28T19:57:41.816089+00:00"
-    },
-    {
-      "capperId": "dellera",
-      "title": "Miami Heat vs New York Knicks Prediction, Pick, NBA Cup Odds -- Friday, November 27 - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU0U4bjFsS2xCM3lfR2hTTnRfcXNWVHYtRzNMNVJqa3pwN29QQ01BZ3dpMTdCemZMVS1nUGkwbUFxb0pNZ0hTQXNzQkRaVEhPUUJ3UEMxRHlMMDYtWXh6ZndIZlpSTGN0YUNHb1hZbDBPMU5PXzN3cDFsWGNGM0R0SDFlcXQxanhacEw2amVQWEpfVklETlZxUFBB?oc=5",
-      "published": "Fri, 27 Nov 2026 14:54:00 GMT",
-      "publishedAtUTC": "2026-11-27T14:54:00+00:00",
-      "sports": [
-        "NBA"
-      ],
-      "authorInHeadline": false,
-      "status": "AUTHOR_UNCONFIRMED",
-      "candidateBestBet": true,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-11-27T21:11:55.590235+00:00"
-    },
-    {
-      "capperId": "dellera",
-      "title": "NBA Best Bets for Knicks vs Heat, Pacers vs 76ers, More (Friday, November 27) - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOXzVOdDZiQ1RrWWhWM0lYSnpHdTRLYTFTRlh2MDItNGVPdmtxMGN2VW5WYktxc0NsR3BpUm1jNDZnNTB4a0lwdWJRQ3l6bExiN1RMOUNTenY2R2Vqa2JyaFVDWWpnTkZnWEFDNXFIaXE4czVGNUVKMkFQb1NZTXFDd3pHQ05CakxQZ3JSOWlkRlpCZWRTcDhfYnBRX1N4U2tnU2YxSm4xazFXdw?oc=5",
-      "published": "Fri, 27 Nov 2026 17:12:00 GMT",
-      "publishedAtUTC": "2026-11-27T17:12:00+00:00",
-      "sports": [
-        "NBA"
-      ],
-      "authorInHeadline": false,
-      "status": "AUTHOR_UNCONFIRMED",
-      "candidateBestBet": true,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-11-27T21:11:55.590235+00:00"
     },
     {
       "capperId": "stuckey",
