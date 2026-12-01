@@ -1,6 +1,6 @@
 {
-  "dateET": "2026-11-30",
-  "updatedAtUTC": "2026-11-30T17:08:57.967548+00:00",
+  "dateET": "2026-12-01",
+  "updatedAtUTC": "2026-12-01T07:48:22.343943+00:00",
   "sources": {
     "ATP": {
       "status": "OK",
@@ -11,7 +11,7 @@
     "WTA": {
       "status": "OK",
       "quoteErrors": 0,
-      "scheduledSingles": 4,
+      "scheduledSingles": 19,
       "matchedMarkets": 0,
       "eligibleCandidates": 0,
       "ratingsDate": "2026-11-15"
@@ -24,9 +24,9 @@
     "eligibleMatches": 0
   },
   "unmodeledUpcoming": {
-    "ATP Challenger": 8,
-    "WTA Challenger": 3,
-    "ITF": 13
+    "ATP Challenger": 63,
+    "WTA Challenger": 19,
+    "ITF": 115
   },
   "picks": [
     {
