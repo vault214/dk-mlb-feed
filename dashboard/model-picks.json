@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "visibility": "public-sanitized",
   "note": "Model-only data. Actual Bet?, Matched Trade ID, bank transactions, account identifiers, dollar balances, and other private financial information are excluded.",
-  "updatedAt": "2026-12-01T16:10:40Z",
+  "updatedAt": "2026-12-01T16:12:04Z",
   "rows": [
     {
       "entryId": "NCAAF-PASS-2026-09-26-SATAM",
@@ -12866,7 +12866,7 @@
       "officialBankrollUnits": null,
       "reason": "No",
       "boardTimestampET": null,
-      "sourceRun": "NHL-v2. OFFICIAL PASS — RESEARCH GATE; SHADOW RESEARCH PASS. Champion–challenger audit only: San Jose YES 30¢ is the shadow-lead candidate generator; Colorado YES 52¢ is challenger candidate. Both exact Kalshi markets active, displayed size, upcoming and below 75¢; observed 2026-12-01 11:04 ET. No staked selections. Goalies for Colorado–Boston were conflicting/projected rather than independently confirmed; required opponent-adjusted 5v5 xG/shot-quality, goalie-quality shrinkage, significant lineup review and validated independent scoring model are absent. Historical shadow rules are heterogeneous/not reconstructable as a validated replica. No probabilities/edges inferred from Kalshi. NHL historical score-only baseline underperformed; v4 eligibility remains false. No official/shadow stake."
+      "sourceRun": "NHL-v2. OFFICIAL PASS — RESEARCH GATE; SHADOW RESEARCH PASS. Champion–challenger audit only: San Jose YES 30¢ is the shadow-lead candidate generator; Colorado YES 52¢ is challenger candidate. DIRECT KALSHI PREGAME ASK: both exact contracts active, displayed executable size (San Jose 44,944.22; Colorado 115,564.10), upcoming and below 75¢; observed 2026-12-01 11:04 ET. No staked selections. Goalies for Colorado–Boston were conflicting/projected rather than independently confirmed; required opponent-adjusted 5v5 xG/shot-quality, goalie-quality shrinkage, significant lineup review and validated independent scoring model are absent. Historical shadow rules are heterogeneous/not reconstructable as a validated replica. No probabilities/edges inferred from Kalshi. NHL historical score-only baseline underperformed; v4 eligibility remains false. No official/shadow stake."
     },
     {
       "entryId": "NCAAB-OFFICIAL-023",
