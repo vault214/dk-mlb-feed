@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "visibility": "public-sanitized",
   "note": "Model-only data. Actual Bet?, Matched Trade ID, bank transactions, account identifiers, dollar balances, and other private financial information are excluded.",
-  "updatedAt": "2026-12-02T16:04:36Z",
+  "updatedAt": "2026-12-02T16:05:20Z",
   "rows": [
     {
       "entryId": "NCAAF-PASS-2026-09-26-SATAM",
@@ -12936,7 +12936,7 @@
       "result": "Pending",
       "plUnits": null,
       "officialBankrollUnits": null,
-      "reason": "MINIMUM-ACTION — BELOW NORMAL EDGE BAR; PAPER ONLY. DIRECT KALSHI PREGAME ASK: exact active Minnesota YES contract; observed 11:02 ET; displayed executable ask size 72,801.49. Scheduled event is upcoming tonight per NBA schedule. Ask <=75¢. NBA morning injury report is incomplete for several teams; independent adjusted efficiency, pace, minutes/usage and calibrated probability/edge unavailable; fields left blank. $1 spent gross profit if YES wins ≈$0.4925 pre-fee; one contract costs 67¢ and returns $1 (33¢ gross). Fees unverified; no actual trade.",
+      "reason": "MINIMUM-ACTION — BELOW NORMAL EDGE BAR; PAPER ONLY. NBA GitHub candidate board was stale (board_date_et 2026-11-23); no board prices reused. DIRECT KALSHI PREGAME ASK: exact active Minnesota YES contract; observed 11:02 ET; displayed executable ask size 72,801.49. Official NBA schedule lists Minnesota at LA Clippers tonight at 10:30 PM ET. Ask <=75¢. NBA morning injury report is incomplete for several teams; independent adjusted efficiency, pace, minutes/usage and calibrated probability/edge unavailable; fields left blank. $1 spent gross profit if YES wins ≈$0.4925 pre-fee; one contract costs 67¢ and returns $1 (33¢ gross). Fees unverified; no actual trade.",
       "boardTimestampET": "2026-12-02 11:02 ET",
       "sourceRun": "Scheduled 11:00 AM ET sports-model run"
     },
@@ -12960,7 +12960,7 @@
       "result": "Pending",
       "plUnits": null,
       "officialBankrollUnits": null,
-      "reason": "RISKIER SHADOW; PAPER ONLY. DIRECT KALSHI PREGAME ASK: exact active Sacramento YES contract; observed 11:02 ET; displayed executable ask size 41,026.97. Separate game, higher-variance underdog diagnostic; scheduled upcoming tonight per NBA schedule. Ask <=75¢. Independent injury-adjusted probability/edge unavailable; no edge or calibration claim. $1 spent gross profit if YES wins ≈$3.1667 pre-fee; one contract costs 24¢ and returns $1 (76¢ gross). Fees unverified; no actual trade.",
+      "reason": "RISKIER SHADOW; PAPER ONLY. NBA GitHub candidate board was stale (board_date_et 2026-11-23); no board prices reused. DIRECT KALSHI PREGAME ASK: exact active Sacramento YES contract; observed 11:02 ET; displayed executable ask size 41,026.97. Separate game, higher-variance underdog diagnostic; Sacramento at Phoenix is scheduled for 9:00 PM ET. Ask <=75¢. Independent injury-adjusted probability/edge unavailable; no edge or calibration claim. $1 spent gross profit if YES wins ≈$3.1667 pre-fee; one contract costs 24¢ and returns $1 (76¢ gross). Fees unverified; no actual trade.",
       "boardTimestampET": "2026-12-02 11:02 ET",
       "sourceRun": "Scheduled 11:00 AM ET sports-model run"
     },
@@ -12984,7 +12984,7 @@
       "result": "Research pass",
       "plUnits": null,
       "officialBankrollUnits": null,
-      "reason": "NHL-v3 lead/challenger evaluation; no staked selection. DIRECT KALSHI PREGAME ASK observed 11:02 ET; both exact contracts active, executable displayed size, and scheduled for tonight; both asks <=75¢. Lead generator evaluated moneyline candidate; challenger market-type comparison includes full-game Over 5.5 (rules include OT; shootout winner counts as one goal). Historical shadow rule is heterogeneous and cannot be reliably reconstructed as a replica; this is not a validated strategy. Independent prior-game 5v5 xG/shot quality, confirmed starters/goalie quality, material lineup/injury status and calibrated regulation/OT model were not verified; v4 remains research-only/ineligible. Official PASS — RESEARCH GATE; SHADOW RESEARCH PASS because no evidence-supported distinct testable rationale could be established. Frozen Dec1 baseline official 7–11 −6.3121u/18u; shadow 22–16 +10.0906u/29.5u, descriptive only.",
+      "reason": "NHL-v3 lead/challenger evaluation; no staked selection. NHL board_date_et 2026-11-23 was stale; no board quotes reused. DIRECT KALSHI PREGAME ASK observed 11:02 ET; exact active Tampa moneyline YES 46¢ (displayed size 20,838.80) and challenger full-game Over 5.5 YES 55¢ (size 48,753.02); both <=75¢, tonight 7:30 PM ET. NHL.com Dec 1 preview said Victor Hedman and Erik Cernak missed Saturday, Hagel and Holmberg also did not play, and Kucherov left with an injury; day-of availability and starting goalie were not confirmed. Lead candidate generator was the historical shadow approach; historical rules are heterogeneous and cannot be reliably reconstructed as a replica. Challenger total candidate evaluated under NHL-v3; total settles regulation+OT with shootout winner adding one goal. Independent prior-game 5v5 xG/shot quality, confirmed goalie quality, current lineup and calibrated regulation/OT model not verified; v4 remains research-only/ineligible. Official PASS — RESEARCH GATE; SHADOW RESEARCH PASS: no evidence-supported distinct testable rationale established. Frozen Dec 1 baseline official 7–11 −6.3121u/18u; shadow 22–16 +10.0906u/29.5u, descriptive only.",
       "boardTimestampET": "2026-12-02 11:02 ET",
       "sourceRun": "Scheduled 11:00 AM ET sports-model run"
     },
@@ -13008,7 +13008,7 @@
       "result": "Pending",
       "plUnits": null,
       "officialBankrollUnits": null,
-      "reason": "MINIMUM-ACTION — BELOW NORMAL EDGE BAR; PAPER ONLY. DIRECT KALSHI PREGAME ASK: exact active Miami YES contract; observed 11:02 ET; displayed executable ask size 30,474.57. Official schedule lists upcoming game tonight. Ask <=75¢. Men's feed exists but candidate board is stale (board_date_et 2026-11-23); stale prices were discarded and this exact live Kalshi market was fetched directly. Independent transfer/roster continuity, injuries, adjusted efficiency/pace, venue-adjusted model and calibration not sufficient to estimate probability or edge; blank. $1 spent gross profit if YES wins ≈$0.4085 pre-fee; one contract costs 71¢ and returns $1 (29¢ gross). Fees unverified; no actual trade.",
+      "reason": "MINIMUM-ACTION — BELOW NORMAL EDGE BAR; PAPER ONLY. Men's NCAAB GitHub feed exists, but board_date_et 2026-11-23 was stale; all board prices discarded and the exact live market was fetched directly from Kalshi. DIRECT KALSHI PREGAME ASK: active Miami YES ask 71¢, displayed size 30,474.57; observed 11:02 ET. Alabama at Miami is scheduled tonight at 9:15 PM ET per Miami Athletics. Ask <=75¢. Independent transfer/roster continuity, injuries, adjusted efficiency/pace, venue-adjusted model and calibration not sufficient to estimate probability or edge; fields blank. $1 spent gross profit if YES wins ≈$0.4085 pre-fee; one contract costs 71¢ and returns $1 (29¢ gross). Fees unverified; no actual trade.",
       "boardTimestampET": "2026-12-02 11:02 ET",
       "sourceRun": "Scheduled 11:00 AM ET sports-model run"
     },
@@ -13032,7 +13032,7 @@
       "result": "Pending",
       "plUnits": null,
       "officialBankrollUnits": null,
-      "reason": "RISKIER SHADOW; PAPER ONLY. DIRECT KALSHI PREGAME ASK: exact active Louisiana Tech YES contract; observed 11:02 ET; displayed executable ask size 3,147.00. Separate men's game and higher-variance underdog diagnostic; current slate listing indicates upcoming tonight. Rematch context: Tech lost the prior meeting; Texas State reported 10-0 with a long home streak, making this a high-variance shadow, not a model edge. Ask <=75¢. Independent injury/roster/minutes and calibrated probability unavailable. $1 spent gross profit if YES wins ≈$5.25 pre-fee; one contract costs 16¢ and returns $1 (84¢ gross). Fees unverified; no actual trade.",
+      "reason": "RISKIER SHADOW; PAPER ONLY. Men's NCAAB board_date_et 2026-11-23 was stale; no board quotes reused. DIRECT KALSHI PREGAME ASK: active Louisiana Tech YES ask 16¢, displayed size 3,147.00; observed 11:02 ET. Separate game and higher-variance underdog diagnostic; Louisiana Tech at Texas State is scheduled for 7:00 PM CT / 8:00 PM ET per Texas State Athletics. Rematch context: Tech lost the prior meeting; Texas State was 10-0 with a 15-game home streak in its official preview. This is a high-variance shadow, not an independent model edge. Ask <=75¢; injury/roster/minutes inputs and calibrated probability unavailable. $1 spent gross profit if YES wins ≈$5.25 pre-fee; one contract costs 16¢ and returns $1 (84¢ gross). Fees unverified; no actual trade.",
       "boardTimestampET": "2026-12-02 11:02 ET",
       "sourceRun": "Scheduled 11:00 AM ET sports-model run"
     }
