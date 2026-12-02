@@ -1,32 +1,32 @@
 {
   "schemaVersion": 2,
-  "updatedAtUTC": "2026-12-01T04:14:09.276582+00:00",
-  "scanDateET": "2026-11-30",
+  "updatedAtUTC": "2026-12-02T10:47:29.808596+00:00",
+  "scanDateET": "2026-12-02",
   "scanHealth": "OK",
-  "lastSuccessfulSourceScanUTC": "2026-12-01T04:14:09.276582+00:00",
+  "lastSuccessfulSourceScanUTC": "2026-12-02T10:47:29.808596+00:00",
   "sourceStatus": [
     {
       "capperId": "koerner",
       "provider": "GoogleNewsRSS",
       "status": "OK",
-      "freshLeads": 2,
-      "checkedAtUTC": "2026-12-01T04:14:09.276582+00:00",
+      "freshLeads": 0,
+      "checkedAtUTC": "2026-12-02T10:47:29.808596+00:00",
       "errors": []
     },
     {
       "capperId": "stuckey",
       "provider": "GoogleNewsRSS",
       "status": "OK",
-      "freshLeads": 13,
-      "checkedAtUTC": "2026-12-01T04:14:09.276582+00:00",
+      "freshLeads": 8,
+      "checkedAtUTC": "2026-12-02T10:47:29.808596+00:00",
       "errors": []
     },
     {
       "capperId": "dellera",
       "provider": "GoogleNewsRSS",
       "status": "OK",
-      "freshLeads": 4,
-      "checkedAtUTC": "2026-12-01T04:14:09.276582+00:00",
+      "freshLeads": 7,
+      "checkedAtUTC": "2026-12-02T10:47:29.808596+00:00",
       "errors": []
     },
     {
@@ -34,7 +34,7 @@
       "provider": "GoogleNewsRSS",
       "status": "OK",
       "freshLeads": 0,
-      "checkedAtUTC": "2026-12-01T04:14:09.276582+00:00",
+      "checkedAtUTC": "2026-12-02T10:47:29.808596+00:00",
       "errors": []
     },
     {
@@ -42,61 +42,19 @@
       "provider": "VSiN",
       "status": "OK",
       "freshLeads": 0,
-      "checkedAtUTC": "2026-12-01T04:14:09.276582+00:00",
+      "checkedAtUTC": "2026-12-02T10:47:29.808596+00:00",
       "errors": []
     }
   ],
-  "freshLeadsThisRun": 19,
-  "retainedRecentLeads": 5,
+  "freshLeadsThisRun": 15,
+  "retainedRecentLeads": 3,
   "leads": [
     {
-      "capperId": "koerner",
-      "title": "Week 12 NFL Player Props: Sean Koerner\u2019s Best Bets & Parlays for Sunday - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdkFVN0hoXzNTMFRoV05Ea2NCX3h2c2UtcUR5SjRvQ2hrTGxfSVJNeWNKVUVlRkgzTXI1cHJhY1hGaVlPZ3M2NmNkTVpxNGdOVk1vZDQzaXRLd09qYlZhcmNJYWFCR1J4dGZiNVZDektEZnFqTlJscjVETGZDRUtKWTdCQU5ZMUhWckhTQlhPWU92TFNUd296SGNQZWJTcmtPSnc?oc=5",
-      "published": "Sun, 29 Nov 2026 00:31:00 GMT",
-      "publishedAtUTC": "2026-11-29T00:31:00+00:00",
-      "sports": [
-        "NFL"
-      ],
-      "authorInHeadline": true,
-      "status": "UNVERIFIED_DISCOVERY_ONLY",
-      "candidateBestBet": true,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-11-29T01:14:53.721366+00:00"
-    },
-    {
-      "capperId": "koerner",
-      "title": "NFL Touchdown Parlay Week 12: Anthony Richardson, Mike Evans, Jordan Mason - Yahoo Sports",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa0cxQ05OV3BkdFNqR2VmSnE4MmJRa2h3X0RscXFuLXpmWW9VakVibE5XNGRoOGZhV2o5Nnl0WnFOb1hjT1UzcDZLaWRtNlRIdGJDVDFPNjA3NVlmVUIxNHZvckN5SUtZaV93VW1WS1dhY3ZGalZjbVR0dkFzMTZQanhoeXQ5eVFnWTNYYWl3?oc=5",
-      "published": "Sun, 29 Nov 2026 02:00:00 GMT",
-      "publishedAtUTC": "2026-11-29T02:00:00+00:00",
-      "sports": [
-        "NFL"
-      ],
-      "authorInHeadline": false,
-      "status": "AUTHOR_UNCONFIRMED",
-      "candidateBestBet": false,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-12-01T01:54:49.038285+00:00"
-    },
-    {
       "capperId": "stuckey",
-      "title": "Panthers vs Buccanneers Predictions, Odds, Picks, MNF Inactives - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ1JZOG55bXNRbzFhS08tM1VTYUMtM05oWFdxb0duZmdRUnBpUXl2T0hrbjY1RzI1X2NYNVFERGpmclpqeXFVUFpvTC1fbThCeHl1Q3RNaXRPWHBDdXZOaFo0MTJRazFUNmlkTEJWN0hBTXRhcmsyQ3NGNU5td01YYmRrV252bUNpZEdZUHp0WlB1R3ZWM3lka05DZThSZmpvVmViUEY0U1BIbTJaVnFLX1ZhWmVQWWtrZTdiOTU3VFhIMElUWVJ2bFhCT3hkLVRu?oc=5",
-      "published": "Mon, 30 Nov 2026 23:55:00 GMT",
-      "publishedAtUTC": "2026-11-30T23:55:00+00:00",
+      "title": "Raiders vs Browns Best Bets: Props, Picks, SNF Predictions, Odds - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ1lQSlRNUVZDSFpPbGZ2Q0xpMW1iclp6VE5VOVF3ZTlqcF9YeVMybDBoek9rOUJKSmZHcHFYTVA1aWR5UE84eVNCb1NxaTh4TXh4bC1xX19wUEk4dXNCNG16Z2NJVTlHNDNRbm54Z3JHQ0V2al9nSjZ4MmdKdGtPU0JVOWUzZmR5STVabzNFZkhaaXM5MjByRWZwdWpsWWFEaGZ4dm1oSElVR245amc?oc=5",
+      "published": "Sun, 29 Nov 2026 23:14:00 GMT",
+      "publishedAtUTC": "2026-11-29T23:14:00+00:00",
       "sports": [],
       "authorInHeadline": false,
       "status": "AUTHOR_UNCONFIRMED",
@@ -108,29 +66,7 @@
         "event start time",
         "reviewer approval"
       ],
-      "firstSeenUTC": "2026-12-01T01:54:49.038285+00:00"
-    },
-    {
-      "capperId": "stuckey",
-      "title": "College Football Picks, Prediction: Stuckey\u2019s Week 13 Bets for Vanderbilt vs Tennessee, Ohio State vs Michigan - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPS3dLbGhsTGRqS3VLUTVmUFdxRmZHc3BSOXdZUjJjeUx5T3MxUWwwcm5sbGlHajBkZ0lSTnpGZGd6T1FuTlc5MFNfT1hqT3NRXzdNdFlBS1JfTGN4UlBvSTVqemcxSkxfQkU0T0FoMnNJczBlSjJfdFNNal9oMnltNkRQUWt5ekRPaVJwM2RhLS1MZVRsZFQ0T1d2a0NhMnd5MU5PYnVHOVBVVnVYa3hXRnhhaGNVUDVsM282OU01bjhHNGhiVUxXUEtNV2dyWDE1WUJhSzZzZlE2RnFta1NWMEJNcw?oc=5",
-      "published": "Sat, 28 Nov 2026 14:48:00 GMT",
-      "publishedAtUTC": "2026-11-28T14:48:00+00:00",
-      "sports": [
-        "NFL",
-        "NCAAF"
-      ],
-      "authorInHeadline": true,
-      "status": "UNVERIFIED_DISCOVERY_ONLY",
-      "candidateBestBet": true,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-11-27T21:11:55.590235+00:00"
+      "firstSeenUTC": "2026-11-30T02:57:51.078141+00:00"
     },
     {
       "capperId": "stuckey",
@@ -155,29 +91,10 @@
     },
     {
       "capperId": "stuckey",
-      "title": "Raiders vs Browns Best Bets: Props, Picks, SNF Predictions, Odds - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ1lQSlRNUVZDSFpPbGZ2Q0xpMW1iclp6VE5VOVF3ZTlqcF9YeVMybDBoek9rOUJKSmZHcHFYTVA1aWR5UE84eVNCb1NxaTh4TXh4bC1xX19wUEk4dXNCNG16Z2NJVTlHNDNRbm54Z3JHQ0V2al9nSjZ4MmdKdGtPU0JVOWUzZmR5STVabzNFZkhaaXM5MjByRWZwdWpsWWFEaGZ4dm1oSElVR245amc?oc=5",
-      "published": "Sun, 29 Nov 2026 23:14:00 GMT",
-      "publishedAtUTC": "2026-11-29T23:14:00+00:00",
-      "sports": [],
-      "authorInHeadline": false,
-      "status": "AUTHOR_UNCONFIRMED",
-      "candidateBestBet": true,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-11-30T02:57:51.078141+00:00"
-    },
-    {
-      "capperId": "stuckey",
-      "title": "Commanders vs Cardinals Predictions, Picks, NFL Odds, Week 12 Inactives - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeUQtRGU5Q3RUTmkwbzhKS0JHSVUxMVhRLW5mSEpDWmlOVFA4R043ZUNKV1dLcjJDYy0ybGRRMl9UN0hTeE92WHRRb085cG44dUdlbTMxSWRjbDVwSFJ6dXlWcUNxQ3B2TTVBb2tweVhRcHl1YXF1M19TTk5TeTlvN1hMMXRDT09CTlFxbDgxa29PWTZVQWwyWFMtSDJuaWVxQnRQZmlMU2hIaFdxenlCcGgyYmFLOVZ5QVNuMHl3?oc=5",
-      "published": "Sun, 29 Nov 2026 21:25:00 GMT",
-      "publishedAtUTC": "2026-11-29T21:25:00+00:00",
+      "title": "Titans vs Jaguars Prediction, Picks, NFL Week 12 Odds - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMjFybFhvMW1JT0FkTWJJLXZQYkloaERyQ1JuVmxIS0JBblFhSTBmR0ZfakFEQmt5WmpldUNLVF9LaTNEWGlZdmlKUHhJU0V1Q3V2Um5PZEhyUGZYeXlhMHB4Z2lOWElZQXdoYlk1b3hjd2ExclYyeUxWS0lyVkNRajRNaVhiVGJ5ejJ3UHA5dElLNWNiUTlrcXBTQlVkNFVXTmw4eUtjemtyWGROZ3dFenFSZ3pBT09RLWc0?oc=5",
+      "published": "Sun, 29 Nov 2026 16:52:00 GMT",
+      "publishedAtUTC": "2026-11-29T16:52:00+00:00",
       "sports": [
         "NFL"
       ],
@@ -214,12 +131,12 @@
     },
     {
       "capperId": "stuckey",
-      "title": "Tennessee vs Vanderbilt Prediction, NCAAF Odds, Expert Picks: Best Bet for Volunteers-Commodores - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQWtOQXdhZXRMNmRydHlmSERqU1hLMzJhODM0MXk0Tmo5ejZwNkJMTVBHdFphMWxBc3VZUk5kWk9lRHZQUTloNFVPc0tvRy1ZUFlQc2VsRnNfMVhBc3Q1WTlHNHZDUjdlV2VhYmluX1p3eGlmUWhSTnpiTzdYbTBvYVBPcFJLdmxyLVRTYl92VlprcXlGVDdKNWlKdFA1UndxeUl1ZGlINzFOR3pxd25VOU1MaFAtc2NYSWpFN0xJT1k?oc=5",
-      "published": "Sat, 28 Nov 2026 22:57:00 GMT",
-      "publishedAtUTC": "2026-11-28T22:57:00+00:00",
+      "title": "Commanders vs Cardinals Predictions, Picks, NFL Odds, Week 12 Inactives - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeUQtRGU5Q3RUTmkwbzhKS0JHSVUxMVhRLW5mSEpDWmlOVFA4R043ZUNKV1dLcjJDYy0ybGRRMl9UN0hTeE92WHRRb085cG44dUdlbTMxSWRjbDVwSFJ6dXlWcUNxQ3B2TTVBb2tweVhRcHl1YXF1M19TTk5TeTlvN1hMMXRDT09CTlFxbDgxa29PWTZVQWwyWFMtSDJuaWVxQnRQZmlMU2hIaFdxenlCcGgyYmFLOVZ5QVNuMHl3?oc=5",
+      "published": "Sun, 29 Nov 2026 21:25:00 GMT",
+      "publishedAtUTC": "2026-11-29T21:25:00+00:00",
       "sports": [
-        "NCAAF"
+        "NFL"
       ],
       "authorInHeadline": false,
       "status": "AUTHOR_UNCONFIRMED",
@@ -231,18 +148,15 @@
         "event start time",
         "reviewer approval"
       ],
-      "firstSeenUTC": "2026-11-28T19:57:41.816089+00:00"
+      "firstSeenUTC": "2026-11-29T20:27:21.741656+00:00"
     },
     {
       "capperId": "stuckey",
-      "title": "College Football Moneyline Underdogs: Our Week 13 Plus-Money Picks for Saturday, Nov. 28 - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM2NhVjlIQUp0Qkl5cmhrS1VGU0pqZ0EtZFZZOTl0dmtvQU9DWVVFci0xVXNXVE9qQm85ZUhqYkJWZ19DeGtIX3VCZ3pZaWtja1U3c0xVd0dXS3hzdENiSzU2WThoWDhnV245cTdfRmlkQi1WSlFwaDBJMjBLbGREM1U4RW91bHVJbHFDWGM0RXozMTNKejkzX0kxS1ZMaXJiam5RdQ?oc=5",
-      "published": "Sat, 28 Nov 2026 10:16:00 GMT",
-      "publishedAtUTC": "2026-11-28T10:16:00+00:00",
-      "sports": [
-        "NFL",
-        "NCAAF"
-      ],
+      "title": "Panthers vs Buccanneers Predictions, Odds, Picks, MNF Inactives - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ1JZOG55bXNRbzFhS08tM1VTYUMtM05oWFdxb0duZmdRUnBpUXl2T0hrbjY1RzI1X2NYNVFERGpmclpqeXFVUFpvTC1fbThCeHl1Q3RNaXRPWHBDdXZOaFo0MTJRazFUNmlkTEJWN0hBTXRhcmsyQ3NGNU5td01YYmRrV252bUNpZEdZUHp0WlB1R3ZWM3lka05DZThSZmpvVmViUEY0U1BIbTJaVnFLX1ZhWmVQWWtrZTdiOTU3VFhIMElUWVJ2bFhCT3hkLVRu?oc=5",
+      "published": "Tue, 01 Dec 2026 01:15:00 GMT",
+      "publishedAtUTC": "2026-12-01T01:15:00+00:00",
+      "sports": [],
       "authorInHeadline": false,
       "status": "AUTHOR_UNCONFIRMED",
       "candidateBestBet": true,
@@ -253,7 +167,7 @@
         "event start time",
         "reviewer approval"
       ],
-      "firstSeenUTC": "2026-11-28T19:57:41.816089+00:00"
+      "firstSeenUTC": "2026-12-01T01:54:49.038285+00:00"
     },
     {
       "capperId": "stuckey",
@@ -278,71 +192,6 @@
     },
     {
       "capperId": "stuckey",
-      "title": "Louisiana Tech vs Georgia Southern Prediction, Pick, College Football Odds for Saturday, Nov. 28 - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQXhZcTFqb0FCT05jQWNCdU84VWFJTEY2UWhpM2dXaVY4SXRVRXZkUUtzVndwd0RrNUpIbjQ0Vnp3ejI0aG0tenA4Nk1nZEV3LXdsV1JXTnNPbElKWjZ5QUItYTl0dVhyQWRTWHE4cVhrc0RSZHpmY1RSaDJFOXRYSGhRcUJfQ2JDd3RmSnpRNXlIR0t3YzdBck1MX25qb090OWR2YnlueDQtRDBScjRfZjQ3dUNyNUJYdzNrXzVNOS1wNWV6UHgtTkQ1Wi0tTGZDQ0JmUmpTTE45ZWg5UFE?oc=5",
-      "published": "Sat, 28 Nov 2026 10:16:00 GMT",
-      "publishedAtUTC": "2026-11-28T10:16:00+00:00",
-      "sports": [
-        "NFL",
-        "NCAAF"
-      ],
-      "authorInHeadline": false,
-      "status": "AUTHOR_UNCONFIRMED",
-      "candidateBestBet": true,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-11-28T19:57:41.816089+00:00"
-    },
-    {
-      "capperId": "stuckey",
-      "title": "Week 13 College Football Picks: NCAAF Favorites for Purdue vs Indiana, Louisiana Tech vs Georgia Southern - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOT1gwX3AxMWt1RXpJbHFRbkdjQ040U2M0ZGlrQjA1VUNKWnNBZjItN2h0UGxVRkR5ZnRFeUU0NEdqanRpNVNOSmVwNXd4aDM0MkZoXzlheDVUenFzT2RtWWhqNFRnMDUycmdzeTdSMDkydDBBVlRXSWxXV3EzeDVhdFkyUUFXelRzSU1sQXhWcDJqQVloZmNYWU55em53Q19wUkFUUlhyUDRNbDhWVWVycklfcVh6eF8zZ1ZDNGVKMEJLeU5hQldRTF9IZVpLNkxXZXgtTEZzdk1oMmZOQVlkTUZ6ZlVUZw?oc=5",
-      "published": "Sat, 28 Nov 2026 10:16:00 GMT",
-      "publishedAtUTC": "2026-11-28T10:16:00+00:00",
-      "sports": [
-        "NFL",
-        "NCAAF"
-      ],
-      "authorInHeadline": false,
-      "status": "AUTHOR_UNCONFIRMED",
-      "candidateBestBet": true,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-11-28T19:57:41.816089+00:00"
-    },
-    {
-      "capperId": "stuckey",
-      "title": "Titans vs Jaguars Prediction, Picks, NFL Week 12 Odds - Yahoo Sports",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS1pCTTlWNXBOZWJZcW50RzZON2h0VnVSVkVCSnRUSXV2TWZZU1FwYnB6OWplZlg2eHhnWk1aSi1LU0hHNzhVV05NZ19hVWo4UWFLNndwcmUzajNXWmpnRHhFQ2VFT1hjclZUcEVCbWdRU0JiSUxwMG05YWxuVE5mSTJ6N2RuYW9fcnlTRzBVWjNvVHVtdVE?oc=5",
-      "published": "Sun, 29 Nov 2026 16:51:52 GMT",
-      "publishedAtUTC": "2026-11-29T16:51:52+00:00",
-      "sports": [
-        "NFL"
-      ],
-      "authorInHeadline": false,
-      "status": "AUTHOR_UNCONFIRMED",
-      "candidateBestBet": true,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-12-01T01:54:49.038285+00:00"
-    },
-    {
-      "capperId": "stuckey",
       "title": "Seahawks vs 49ers Predictions, Odds, NFL Spread Pick - Yahoo Sports",
       "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORElURDNKUHdGZ0YxalFldHpFMzRSODJXS2ZrckJpQlBhbHFBWU1ZM1drUkItSWh0TTd2M0FUcDdYSUZGTkljZDM4RjV5eHZ1MVZCMXpnd1NCdjdMWUxSV25KcXJpLU1KUGlCYWV4X1A1UGttWXZQcXdORjdiNjdhY0ExcEkybFlZNjVVdEprSkxiYk1vOWc?oc=5",
       "published": "Sun, 29 Nov 2026 20:17:21 GMT",
@@ -361,6 +210,86 @@
         "reviewer approval"
       ],
       "firstSeenUTC": "2026-12-01T01:54:49.038285+00:00"
+    },
+    {
+      "capperId": "dellera",
+      "title": "NBA Player Props: Our Staff\u2019s 3 Bets for Tuesday, December 1 - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdk9ZSUYtbkFoTlFESHJUbEdwQzFwYVlHdjl3UDJMbjE1cUV0ZERoQndUN2VpT3pQa0hOcEZiY2ZGZkFFakN0UUkxTTIzOXhvN2ZuTkptZEExaW9zcURyT19EN1J2c0pXbGNhZW1pNGRxS1duWHFVQTR0ZVUzMnJneHdqUHNyZDAtQjJsNWhaVnJxWUwyUVE?oc=5",
+      "published": "Tue, 01 Dec 2026 20:21:00 GMT",
+      "publishedAtUTC": "2026-12-01T20:21:00+00:00",
+      "sports": [
+        "NBA"
+      ],
+      "authorInHeadline": false,
+      "status": "AUTHOR_UNCONFIRMED",
+      "candidateBestBet": true,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-12-02T10:47:29.808596+00:00"
+    },
+    {
+      "capperId": "dellera",
+      "title": "Pacers vs. Cavaliers Odds & Betting Predictions December 2, 2026 - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNczRjczRIdEJXMDlqQXFVeUtKaVhQNnFVTF9zRGd2Zkc4b2FiRm01U0FrUlhjR0poUkhUaDZESXdrTDlOMW5ObGF0OVlqemdqbHE3Z0tiZGJLUnVZeU5kTzVWenhISGxPaXJVTk5aMjlJazFEQ2pXS1FoakZTdi1FVHFSMXZVa3BxY1FlYmtmUDg4OVk?oc=5",
+      "published": "Tue, 01 Dec 2026 08:51:07 GMT",
+      "publishedAtUTC": "2026-12-01T08:51:07+00:00",
+      "sports": [],
+      "authorInHeadline": false,
+      "status": "AUTHOR_UNCONFIRMED",
+      "candidateBestBet": false,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-12-02T10:47:29.808596+00:00"
+    },
+    {
+      "capperId": "dellera",
+      "title": "Knicks vs. Bulls Odds & Betting Predictions December 2, 2026 - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd0d0ZS1pOC1VN19EUk9FM3hSd3JfcE04dTRFekk5MmlIYUNEYTd3ZERNUlpzVUtDYnFwcHIyUVpncUItMm5JWjY2QWp6RXpJUkxpdi1JU2dvRVczQ0RiMjJOX3ZfY3J3U0YzUTJIcHZxeXpuclJiRUdGUDdSa0xZdV9MSUdKMEhTSHBZQVZn?oc=5",
+      "published": "Wed, 02 Dec 2026 06:14:43 GMT",
+      "publishedAtUTC": "2026-12-02T06:14:43+00:00",
+      "sports": [],
+      "authorInHeadline": false,
+      "status": "AUTHOR_UNCONFIRMED",
+      "candidateBestBet": false,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-12-02T10:47:29.808596+00:00"
+    },
+    {
+      "capperId": "dellera",
+      "title": "NBA Best Bets for Timberwolves vs Trail Blazers, Warriors vs Jazz (Tuesday, Dec. 1) - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGVmd1o4YzAzWXo1aUhVMm5YNmJoRVNTTW9jNW13MEVZZnBRNmFzMW8zaGdGXzl4aE95VzN4Tlg3T3RwRGpib251cllxS0ZWcllGaEVZVEU2SkctdDVEM0RDcm16bk0tc3ZmWFF4ZUp2UktDS3NDWmZWVm9faVF2SEJyaUFmZHd1ajVuT3FrOTJhdlVzYmJEMUtIRGVLSlFVS0tQM0ZaZmVPOHU1QjZ6RHhzZw?oc=5",
+      "published": "Wed, 02 Dec 2026 02:15:00 GMT",
+      "publishedAtUTC": "2026-12-02T02:15:00+00:00",
+      "sports": [
+        "NBA"
+      ],
+      "authorInHeadline": false,
+      "status": "AUTHOR_UNCONFIRMED",
+      "candidateBestBet": true,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-12-02T10:47:29.808596+00:00"
     },
     {
       "capperId": "dellera",
@@ -387,8 +316,8 @@
       "capperId": "dellera",
       "title": "Wizards vs. Hornets Odds & Betting Predictions December 1, 2026 - Action Network",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUnBwRmR2QmROc0p4Z0gzWUNMYmFBbDRWWU9WU09VaW5RblNVTk9wdDRjZWxtSl9YWkstaDg4YXFDd3VVcXYxWWh6dTdBTFNxTGxjeXRhS1F1VDkzVnBVS2l4b0p6UXRfNG85c2lmNkhRV04tMkp0UGxaTFkzY2x1ak9TaUxqWkczOERVemY5X3BXWDA?oc=5",
-      "published": "Tue, 01 Dec 2026 01:51:05 GMT",
-      "publishedAtUTC": "2026-12-01T01:51:05+00:00",
+      "published": "Tue, 01 Dec 2026 02:38:47 GMT",
+      "publishedAtUTC": "2026-12-01T02:38:47+00:00",
       "sports": [],
       "authorInHeadline": false,
       "status": "AUTHOR_UNCONFIRMED",
@@ -422,13 +351,13 @@
       "firstSeenUTC": "2026-12-01T04:14:09.276582+00:00"
     },
     {
-      "capperId": "dellera",
-      "title": "NBA Best Bets for Wizards vs Magic, Rockets vs Sixers, More (Saturday, November 28) - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSTF0MFkta0RrMUpKdGcwX21MaFAyMmZYTWpYZDNxTnE1cmpEdVZJQzJ3aVd5WVR4b2pETXhJZl9fTl9uckJjU21rQ2Z3c2Z6dERzdTY2TS1pUVM1SzQ4dWJ6bjNYdmNveEFpSEN5ejhJVE9GVTRDTjhhVVFSWW9NRnRMU1JpQTMwc0VnSVU0NHVVaHpVcVhxaFZaS3hpbjFrQVRMcGo4UEZUY0szSmp2amh3?oc=5",
-      "published": "Sat, 28 Nov 2026 15:48:00 GMT",
-      "publishedAtUTC": "2026-11-28T15:48:00+00:00",
+      "capperId": "stuckey",
+      "title": "Titans vs Jaguars Prediction, Picks, NFL Week 12 Odds - Yahoo Sports",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS1pCTTlWNXBOZWJZcW50RzZON2h0VnVSVkVCSnRUSXV2TWZZU1FwYnB6OWplZlg2eHhnWk1aSi1LU0hHNzhVV05NZ19hVWo4UWFLNndwcmUzajNXWmpnRHhFQ2VFT1hjclZUcEVCbWdRU0JiSUxwMG05YWxuVE5mSTJ6N2RuYW9fcnlTRzBVWjNvVHVtdVE?oc=5",
+      "published": "Sun, 29 Nov 2026 16:51:52 GMT",
+      "publishedAtUTC": "2026-11-29T16:51:52+00:00",
       "sports": [
-        "NBA"
+        "NFL"
       ],
       "authorInHeadline": false,
       "status": "AUTHOR_UNCONFIRMED",
@@ -440,28 +369,7 @@
         "event start time",
         "reviewer approval"
       ],
-      "firstSeenUTC": "2026-11-28T19:57:41.816089+00:00"
-    },
-    {
-      "capperId": "koerner",
-      "title": "NFL Touchdown Parlay Week 12: Anthony Richardson, Mike Evans, Jordan Mason - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYXRydHZZVGdDVFJldHZvanNTd1dsb1Q1a1BOZS1RbDhCdGxOZmZacTRla1JaZlhEbnJvcWF6RGZ3VHpSVmlLU21GUWNMT1REY3RSNm44OWZaSkJHQjMtOVptTGVSbUJ1NkI5WW1KclhzNk9EZURwNTg5b2F6Zlo2a3ZHeVFTQnMwVDFNWnMwTXJOcVR5bXZFVm1zRDdoZ01lcjBJS2U0cU8?oc=5",
-      "published": "Sun, 29 Nov 2026 02:06:00 GMT",
-      "publishedAtUTC": "2026-11-29T02:06:00+00:00",
-      "sports": [
-        "NFL"
-      ],
-      "authorInHeadline": false,
-      "status": "AUTHOR_UNCONFIRMED",
-      "candidateBestBet": false,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-11-29T02:38:35.099814+00:00"
+      "firstSeenUTC": "2026-12-01T01:54:49.038285+00:00"
     },
     {
       "capperId": "koerner",
@@ -502,49 +410,6 @@
         "reviewer approval"
       ],
       "firstSeenUTC": "2026-11-29T20:27:21.741656+00:00"
-    },
-    {
-      "capperId": "stuckey",
-      "title": "Titans vs Jaguars Prediction, Picks, NFL Week 12 Odds - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMjFybFhvMW1JT0FkTWJJLXZQYkloaERyQ1JuVmxIS0JBblFhSTBmR0ZfakFEQmt5WmpldUNLVF9LaTNEWGlZdmlKUHhJU0V1Q3V2Um5PZEhyUGZYeXlhMHB4Z2lOWElZQXdoYlk1b3hjd2ExclYyeUxWS0lyVkNRajRNaVhiVGJ5ejJ3UHA5dElLNWNiUTlrcXBTQlVkNFVXTmw4eUtjemtyWGROZ3dFenFSZ3pBT09RLWc0?oc=5",
-      "published": "Sun, 29 Nov 2026 16:52:00 GMT",
-      "publishedAtUTC": "2026-11-29T16:52:00+00:00",
-      "sports": [
-        "NFL"
-      ],
-      "authorInHeadline": false,
-      "status": "AUTHOR_UNCONFIRMED",
-      "candidateBestBet": true,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-11-29T20:27:21.741656+00:00"
-    },
-    {
-      "capperId": "stuckey",
-      "title": "College Football Picks, Predictions: Week 13 Noon Best Bets for Saturday, Nov. 28 - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeS1WeW9rVHhnYW9HWVJQZFdqdGUwSU1RMHJWZm1yX01nckZEeWlfRWNEY0FxZjlaY0Z0VXNFUkQzV2VLeFgwRVNUNVg1MURxTDE4eEczVXI2cnVmRDBPbl84Q3RkMXp4S3gwSmd5WG1JSktYSFZEaHJKVzJOSmJTaDdNNGJSMmNzcDVVR0RYWkh2d2ZPLThiaUE5RlE2cUMxQVJpcGtVc2V0RXFaNDdrZ1EzMWs?oc=5",
-      "published": "Sat, 28 Nov 2026 10:05:00 GMT",
-      "publishedAtUTC": "2026-11-28T10:05:00+00:00",
-      "sports": [
-        "NFL",
-        "NCAAF"
-      ],
-      "authorInHeadline": false,
-      "status": "AUTHOR_UNCONFIRMED",
-      "candidateBestBet": true,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-11-28T19:57:41.816089+00:00"
     }
   ],
   "note": "Discovery is not automatic verification, even when source health is OK. No inferred bets. RSS providers may block requests."
