@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T04:57:39.867568-05:00",
-  "actualYesterdayPnl": 0.0,
-  "actualWeekPnl": 5.45,
-  "actual30dPnl": 288.25,
-  "actualAllTimePnl": -1498.09,
-  "actualAllTimeWinnings": 6062.97,
-  "actualAllTimeLost": 7561.05,
+  "updatedAt": "2026-12-02T06:24:07.625034-05:00",
+  "actualYesterdayPnl": 7.75,
+  "actualWeekPnl": 18.2,
+  "actual30dPnl": 300.99,
+  "actualAllTimePnl": -1490.34,
+  "actualAllTimeWinnings": 6075.71,
+  "actualAllTimeLost": 7566.05,
   "draftKingsPnl": 509.28,
-  "kalshiPnl": -37.04
+  "kalshiPnl": -29.28
 }
