@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "visibility": "public-sanitized",
   "note": "Model-only data. Actual Bet?, Matched Trade ID, bank transactions, account identifiers, dollar balances, and other private financial information are excluded.",
-  "updatedAt": "2026-12-03T16:07:42Z",
+  "updatedAt": "2026-12-03T16:10:08Z",
   "rows": [
     {
       "entryId": "NCAAF-PASS-2026-09-26-SATAM",
@@ -13047,7 +13047,7 @@
       "market": "KXNFLGAME-26DEC03KCLAR-LAR",
       "selection": "YES — Los Angeles Rams win",
       "line": null,
-      "odds": "$0.48 YES ask; displayed size 5896148.80",
+      "odds": "$0.48 YES ask; displayed size 5896724.01",
       "breakEven": "48% ask-implied; not model probability",
       "modelProbability": null,
       "edgePP": null,
@@ -13056,8 +13056,8 @@
       "result": "Pending",
       "plUnits": null,
       "officialBankrollUnits": null,
-      "reason": "MINIMUM-ACTION — BELOW NORMAL EDGE BAR; PAPER ONLY. DIRECT KALSHI PREGAME ASK observed 11:04 ET; exact active public contract, displayed executable size, and known start time verified. Candidate board board_date_et=2026-11-23 was stale; no board prices reused. Paper only; no actual trade. Official NFL report: Chiefs starting RG Trey Smith and starting RT Jaylon Moore are out; Rams C Coleman Shelton is out; Patrick Mahomes and Matthew Stafford practiced fully. Home side chosen as the least speculative available option, but independent team-strength/efficiency/weather model probability and net edge are unavailable; blanks intentionally. Selected ask ≤75¢. For $1 spent, gross win profit ≈$1.083333 pre-fee; one contract costs 48¢ and returns $1 (52¢ gross); fees unverified.",
-      "boardTimestampET": "2026-12-03 11:04 ET",
+      "reason": "MINIMUM-ACTION — BELOW NORMAL EDGE BAR; PAPER ONLY. DIRECT KALSHI PREGAME ASK observed 11:09 ET; exact active public contract, displayed executable size, and known start time verified. Candidate board board_date_et=2026-11-23 was stale; no board prices reused. Paper only; no actual trade. Official NFL report: Chiefs starting RG Trey Smith and starting RT Jaylon Moore are out; Rams C Coleman Shelton is out; Patrick Mahomes and Matthew Stafford practiced fully. Home side chosen as the least speculative available option, but independent team-strength/efficiency/weather model probability and net edge are unavailable; blanks intentionally. Selected ask ≤75¢. For $1 spent, gross win profit ≈$1.083333 pre-fee; one contract costs 48¢ and returns $1 (52¢ gross); fees unverified.",
+      "boardTimestampET": "2026-12-03 11:09 ET",
       "sourceRun": "Scheduled 11:00 AM ET sports-model run"
     },
     {
@@ -13071,7 +13071,7 @@
       "market": "KXNFLSPREAD-26DEC03KCLAR-KC2",
       "selection": "YES — Kansas City wins by over 1.5 points",
       "line": null,
-      "odds": "$0.50 YES ask; displayed size 1254152.59",
+      "odds": "$0.50 YES ask; displayed size 1254554.83",
       "breakEven": "50% ask-implied; not model probability",
       "modelProbability": null,
       "edgePP": null,
@@ -13080,8 +13080,8 @@
       "result": "Pending",
       "plUnits": null,
       "officialBankrollUnits": null,
-      "reason": "RISKIER SHADOW; PAPER ONLY. Same sole Thursday fixture; distinct spread contract. DIRECT KALSHI PREGAME ASK observed 11:04 ET; exact active public contract, displayed executable size, and known start time verified. Candidate board board_date_et=2026-11-23 was stale; no board prices reused. Paper only; no actual trade. Chiefs >1.5 points selected as the higher-variance side comparison against Rams moneyline. No independent spread probability/edge; no claim of positive EV. Selected ask ≤75¢. For $0.50 risk, one contract costs 50¢ and pays $1 if YES (50¢ gross pre-fee); fees unverified.",
-      "boardTimestampET": "2026-12-03 11:04 ET",
+      "reason": "RISKIER SHADOW; PAPER ONLY. Same sole Thursday fixture; distinct spread contract. DIRECT KALSHI PREGAME ASK observed 11:09 ET; exact active public contract, displayed executable size, and known start time verified. Candidate board board_date_et=2026-11-23 was stale; no board prices reused. Paper only; no actual trade. Chiefs >1.5 points selected as the higher-variance side comparison against Rams moneyline. No independent spread probability/edge; no claim of positive EV. Selected ask ≤75¢. For $0.50 risk, one contract costs 50¢ and pays $1 if YES (50¢ gross pre-fee); fees unverified.",
+      "boardTimestampET": "2026-12-03 11:09 ET",
       "sourceRun": "Scheduled 11:00 AM ET sports-model run"
     },
     {
@@ -13095,7 +13095,7 @@
       "market": "KXNBAGAME-26DEC03CLECHI-CLE",
       "selection": "YES — Cleveland wins",
       "line": null,
-      "odds": "$0.60 YES ask; displayed size 687.71",
+      "odds": "$0.60 YES ask; displayed size 571.50",
       "breakEven": "60% ask-implied; not model probability",
       "modelProbability": null,
       "edgePP": null,
@@ -13104,8 +13104,8 @@
       "result": "Pending",
       "plUnits": null,
       "officialBankrollUnits": null,
-      "reason": "MINIMUM-ACTION — BELOW NORMAL EDGE BAR; PAPER ONLY. DIRECT KALSHI PREGAME ASK observed 11:04 ET; exact active public contract, displayed executable size, and known start time verified. Candidate board board_date_et=2026-11-23 was stale; no board prices reused. Paper only; no actual trade. Official NBA injury report at last capture had Cleveland NOT YET SUBMITTED; Chicago report listed Norman Powell OUT and Leonard Miller probable. Cleveland selected as the current modest market favorite, but that price is not model probability; material Cleveland lineup status and calibrated efficiency/minutes model unavailable. No probability/edge claimed. Selected ask ≤75¢. For $1 spent, gross win profit ≈$0.666667 pre-fee; one contract costs 60¢ and returns $1 (40¢ gross); fees unverified.",
-      "boardTimestampET": "2026-12-03 11:04 ET",
+      "reason": "MINIMUM-ACTION — BELOW NORMAL EDGE BAR; PAPER ONLY. DIRECT KALSHI PREGAME ASK observed 11:09 ET; exact active public contract, displayed executable size, and known start time verified. Candidate board board_date_et=2026-11-23 was stale; no board prices reused. Paper only; no actual trade. Official NBA injury report at last capture had Cleveland NOT YET SUBMITTED; Chicago report listed Norman Powell OUT and Leonard Miller probable. Cleveland selected as the current modest market favorite, but that price is not model probability; material Cleveland lineup status and calibrated efficiency/minutes model unavailable. No probability/edge claimed. Selected ask ≤75¢. For $1 spent, gross win profit ≈$0.666667 pre-fee; one contract costs 60¢ and returns $1 (40¢ gross); fees unverified.",
+      "boardTimestampET": "2026-12-03 11:09 ET",
       "sourceRun": "Scheduled 11:00 AM ET sports-model run"
     },
     {
@@ -13119,7 +13119,7 @@
       "market": "KXNBAGAME-26DEC03UTAPOR-UTA",
       "selection": "YES — Utah wins",
       "line": null,
-      "odds": "$0.23 YES ask; displayed size 220849.74",
+      "odds": "$0.23 YES ask; displayed size 219813.11",
       "breakEven": "23% ask-implied; not model probability",
       "modelProbability": null,
       "edgePP": null,
@@ -13128,8 +13128,8 @@
       "result": "Pending",
       "plUnits": null,
       "officialBankrollUnits": null,
-      "reason": "RISKIER SHADOW; PAPER ONLY. Different NBA fixture from official. DIRECT KALSHI PREGAME ASK observed 11:04 ET; exact active public contract, displayed executable size, and known start time verified. Candidate board board_date_et=2026-11-23 was stale; no board prices reused. Paper only; no actual trade. Utah YES is the lower-priced, higher-variance side; no independent model probability/edge claimed and current injury submissions were not yet filed. Selected ask ≤75¢. For $0.50 risk at 23¢, about 2.174 contracts are represented; gross win profit ≈$1.673913 pre-fee (one contract costs 23¢ and returns $1, 77¢ gross); fees unverified.",
-      "boardTimestampET": "2026-12-03 11:04 ET",
+      "reason": "RISKIER SHADOW; PAPER ONLY. Different NBA fixture from official. DIRECT KALSHI PREGAME ASK observed 11:09 ET; exact active public contract, displayed executable size, and known start time verified. Candidate board board_date_et=2026-11-23 was stale; no board prices reused. Paper only; no actual trade. Utah YES is the lower-priced, higher-variance side; no independent model probability/edge claimed and current injury submissions were not yet filed. Selected ask ≤75¢. For $0.50 risk at 23¢, about 2.174 contracts are represented; gross win profit ≈$1.673913 pre-fee (one contract costs 23¢ and returns $1, 77¢ gross); fees unverified.",
+      "boardTimestampET": "2026-12-03 11:09 ET",
       "sourceRun": "Scheduled 11:00 AM ET sports-model run"
     },
     {
@@ -13152,8 +13152,8 @@
       "result": "Pending",
       "plUnits": null,
       "officialBankrollUnits": null,
-      "reason": "MINIMUM-ACTION — BELOW NORMAL EDGE BAR; PAPER ONLY. DIRECT KALSHI PREGAME ASK observed 11:04 ET; exact active public contract, displayed executable size, and known start time verified. Candidate board board_date_et=2026-11-23 was stale; no board prices reused. Paper only; no actual trade. Current official schedules show 7:00 PM ET at Le Moyne. Directional current records/rating data favor Binghamton (5–3 vs 4–6; third-party rating rank 226 vs 308), counterbalanced by Le Moyne home court. Team ratings/rosters and calibrated model are not validated; probability/edge blank. Selected ask ≤75¢. For $1 spent, gross win profit ≈$1.173913 pre-fee; one contract costs 46¢ and returns $1 (54¢ gross); fees unverified.",
-      "boardTimestampET": "2026-12-03 11:04 ET",
+      "reason": "MINIMUM-ACTION — BELOW NORMAL EDGE BAR; PAPER ONLY. DIRECT KALSHI PREGAME ASK observed 11:09 ET; exact active public contract, displayed executable size, and known start time verified. Candidate board board_date_et=2026-11-23 was stale; no board prices reused. Paper only; no actual trade. Current official schedules show 7:00 PM ET at Le Moyne. Directional current records/rating data favor Binghamton (5–3 vs 4–6; third-party rating rank 226 vs 308), counterbalanced by Le Moyne home court. Team ratings/rosters and calibrated model are not validated; probability/edge blank. Selected ask ≤75¢. For $1 spent, gross win profit ≈$1.173913 pre-fee; one contract costs 46¢ and returns $1 (54¢ gross); fees unverified.",
+      "boardTimestampET": "2026-12-03 11:09 ET",
       "sourceRun": "Scheduled 11:00 AM ET sports-model run"
     },
     {
@@ -13176,8 +13176,8 @@
       "result": "Pending",
       "plUnits": null,
       "officialBankrollUnits": null,
-      "reason": "RISKIER SHADOW; PAPER ONLY. Different NCAAB fixture from official. DIRECT KALSHI PREGAME ASK observed 11:04 ET; exact active public contract, displayed executable size, and known start time verified. Candidate board board_date_et=2026-11-23 was stale; no board prices reused. Paper only; no actual trade. Official Nicholls schedule confirms home game vs UTRGV at 7:00 PM ET; Nicholls is the lower-priced side (UTRGV YES ask 58¢), so this is the higher-variance diagnostic. No calibrated probability/edge claimed. Selected ask ≤75¢. For $0.50 risk at 44¢, about 1.136 contracts are represented; gross profit ≈$0.636364 pre-fee (one contract costs 44¢ and returns $1, 56¢ gross); fees unverified.",
-      "boardTimestampET": "2026-12-03 11:04 ET",
+      "reason": "RISKIER SHADOW; PAPER ONLY. Different NCAAB fixture from official. DIRECT KALSHI PREGAME ASK observed 11:09 ET; exact active public contract, displayed executable size, and known start time verified. Candidate board board_date_et=2026-11-23 was stale; no board prices reused. Paper only; no actual trade. Official Nicholls schedule confirms home game vs UTRGV at 7:00 PM ET; Nicholls is the lower-priced side (UTRGV YES ask 58¢), so this is the higher-variance diagnostic. No calibrated probability/edge claimed. Selected ask ≤75¢. For $0.50 risk at 44¢, about 1.136 contracts are represented; gross profit ≈$0.636364 pre-fee (one contract costs 44¢ and returns $1, 56¢ gross); fees unverified.",
+      "boardTimestampET": "2026-12-03 11:09 ET",
       "sourceRun": "Scheduled 11:00 AM ET sports-model run"
     },
     {
@@ -13191,7 +13191,7 @@
       "market": "KXNHLGAME-26DEC03NYIPHI-NYI; KXNHLGAME-26DEC03NYIPHI-PHI; KXNHLTOTAL-26DEC03NYIPHI-6",
       "selection": "Lead shadow-candidate NYI YES 50¢; v2 challenger PHI YES 51¢; total Over 5.5 YES 54¢",
       "line": null,
-      "odds": "$0.50 NO ask; displayed size NYI 40738.74; PHI 2496.31; Over 3654.32",
+      "odds": "NYI 40512.48; PHI 2731.97; Over 3654.32",
       "breakEven": "50% ask-implied; not model probability",
       "modelProbability": null,
       "edgePP": null,
@@ -13200,8 +13200,8 @@
       "result": "Research pass",
       "plUnits": null,
       "officialBankrollUnits": null,
-      "reason": "NHL-v3: NON-STAKED CANDIDATE EVALUATION; DIRECT KALSHI PREGAME ASK observed 11:04 ET; exact active public contract, displayed executable size, and known start time verified. Candidate board board_date_et=2026-11-23 was stale; no board prices reused. Paper only; no actual trade. Official NHL preview lists NYI at Philadelphia 7:30 PM ET; home team had allowed 101 goals (68 at 5v5). Projected-goalie source lists Sorokin .912/+8.5 GSAx vs Vladar .880/−4.5, but both starters remain PROJECTED, not confirmed; this is a testable goalie-quality hypothesis, not a calibrated probability. Historical shadow selection rules are heterogeneous and cannot be reconstructed as a validated replica; new candidate test, not validated replication. Lead candidate generator is historical shadow approach: NYI moneyline YES 50¢. Challenger: v2 independent model evaluates PHI moneyline YES 51¢ and total Over 5.5 YES 54¢ (OT included; shootout winner adds one goal). Same-slate comparison, distinct opposite moneyline sides, all ask prices ≤75¢. OFFICIAL PASS — RESEARCH GATE because no confirmed goalies/current lineup and no independently validated opponent-adjusted 5v5 xG / goal model; v4 research-only and NHL historic score-only baseline underperformed. SHADOW diagnostic: 0.50u on NYI YES due independently sourced projected goalie-quality differential; goalie uncertainty explicit, no model probability/edge claim. Frozen Dec1 baseline: official 7–11, −6.3121u/18u risked; shadow 22–16, +10.0906u/29.5u risked, descriptive only; not statistically significant.",
-      "boardTimestampET": "2026-12-03 11:04 ET",
+      "reason": "NHL-v3: NON-STAKED CANDIDATE EVALUATION; DIRECT KALSHI PREGAME ASK observed 11:09 ET; exact active public contract, displayed executable size, and known start time verified. Candidate board board_date_et=2026-11-23 was stale; no board prices reused. Paper only; no actual trade. Official NHL preview lists NYI at Philadelphia 7:30 PM ET; home team had allowed 101 goals (68 at 5v5). Projected-goalie source lists Sorokin .912/+8.5 GSAx vs Vladar .880/−4.5, but both starters remain PROJECTED, not confirmed; this is a testable goalie-quality hypothesis, not a calibrated probability. Historical shadow selection rules are heterogeneous and cannot be reconstructed as a validated replica; new candidate test, not validated replication. Lead candidate generator is historical shadow approach: NYI moneyline YES 50¢. Challenger: v2 independent model evaluates PHI moneyline YES 51¢ and total Over 5.5 YES 54¢ (OT included; shootout winner adds one goal). Same-slate comparison, distinct opposite moneyline sides, all ask prices ≤75¢. OFFICIAL PASS — RESEARCH GATE because no confirmed goalies/current lineup and no independently validated opponent-adjusted 5v5 xG / goal model; v4 research-only and NHL historic score-only baseline underperformed. SHADOW diagnostic: 0.50u on NYI YES due independently sourced projected goalie-quality differential; goalie uncertainty explicit, no model probability/edge claim. Frozen Dec1 baseline: official 7–11, −6.3121u/18u risked; shadow 22–16, +10.0906u/29.5u risked, descriptive only; not statistically significant.",
+      "boardTimestampET": "2026-12-03 11:09 ET",
       "sourceRun": "Scheduled 11:00 AM ET sports-model run"
     }
   ]
