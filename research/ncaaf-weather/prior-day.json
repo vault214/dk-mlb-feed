@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sport": "NCAAF",
   "source": "CFBD /games + /venues; Open-Meteo Previous Runs fixed prior-day forecast",
-  "updatedUTC": "2026-12-02T11:57:35.532688+00:00",
+  "updatedUTC": "2026-12-04T21:36:31.847081+00:00",
   "records": [
     {
       "cfbd_game_id": "401635525",
@@ -1546,6 +1546,29 @@
       "production_eligible": false
     },
     {
+      "cfbd_game_id": "401635558",
+      "year": 2024,
+      "kickoff_utc": "2024-09-21T18:00:00+00:00",
+      "home_team": "Coastal Carolina",
+      "away_team": "Virginia",
+      "home_points": 24,
+      "away_points": 43,
+      "venue_id": 3654,
+      "stadium": "Brooks Stadium (SC)",
+      "weather": {
+        "forecast_valid_hour_utc": "2024-09-21T18:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 6.7,
+        "precipitation": 0.0,
+        "temperature_2m": 80.2
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
       "cfbd_game_id": "401645331",
       "year": 2024,
       "kickoff_utc": "2024-09-26T23:30:00+00:00",
@@ -1891,6 +1914,29 @@
       "production_eligible": false
     },
     {
+      "cfbd_game_id": "401628375",
+      "year": 2024,
+      "kickoff_utc": "2024-09-28T19:30:00+00:00",
+      "home_team": "Auburn",
+      "away_team": "Oklahoma",
+      "home_points": 21,
+      "away_points": 27,
+      "venue_id": 3785,
+      "stadium": "Jordan-Hare Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2024-09-28T19:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 12.9,
+        "precipitation": 0.0,
+        "temperature_2m": 75.8
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
       "cfbd_game_id": "401643797",
       "year": 2024,
       "kickoff_utc": "2024-10-03T23:00:00+00:00",
@@ -2229,6 +2275,29 @@
         "wind_speed_10m": 10.0,
         "precipitation": 0.0,
         "temperature_2m": 81.1
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
+      "cfbd_game_id": "401645338",
+      "year": 2024,
+      "kickoff_utc": "2024-10-05T17:00:00+00:00",
+      "home_team": "UAB",
+      "away_team": "Tulane",
+      "home_points": 20,
+      "away_points": 71,
+      "venue_id": 7221,
+      "stadium": "Protective Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2024-10-05T17:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 7.4,
+        "precipitation": 0.0,
+        "temperature_2m": 83.1
       },
       "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
       "weather_training_valid": true,
@@ -2926,6 +2995,29 @@
       "production_eligible": false
     },
     {
+      "cfbd_game_id": "401629034",
+      "year": 2024,
+      "kickoff_utc": "2024-10-19T16:00:00+00:00",
+      "home_team": "UConn",
+      "away_team": "Wake Forest",
+      "home_points": 20,
+      "away_points": 23,
+      "venue_id": 3892,
+      "stadium": "Pratt & Whitney Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2024-10-19T16:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 1.8,
+        "precipitation": 0.0,
+        "temperature_2m": 61.1
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
       "cfbd_game_id": "401640984",
       "year": 2024,
       "kickoff_utc": "2024-10-22T23:30:00+00:00",
@@ -3264,6 +3356,29 @@
         "wind_speed_10m": 9.2,
         "precipitation": 0.0,
         "temperature_2m": 56.9
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
+      "cfbd_game_id": "401645353",
+      "year": 2024,
+      "kickoff_utc": "2024-10-26T16:00:00+00:00",
+      "home_team": "Memphis",
+      "away_team": "Charlotte",
+      "home_points": 33,
+      "away_points": 28,
+      "venue_id": 3805,
+      "stadium": "Simmons Bank Liberty Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2024-10-26T16:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 12.2,
+        "precipitation": 0.0,
+        "temperature_2m": 66.5
       },
       "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
       "weather_training_valid": true,
@@ -3616,6 +3731,29 @@
       "production_eligible": false
     },
     {
+      "cfbd_game_id": "401635601",
+      "year": 2024,
+      "kickoff_utc": "2024-11-02T16:00:00+00:00",
+      "home_team": "Miami",
+      "away_team": "Duke",
+      "home_points": 53,
+      "away_points": 31,
+      "venue_id": 3948,
+      "stadium": "Hard Rock Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2024-11-02T16:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 11.9,
+        "precipitation": 0.0,
+        "temperature_2m": 82.0
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
       "cfbd_game_id": "401644760",
       "year": 2024,
       "kickoff_utc": "2024-11-06T00:30:00+00:00",
@@ -3954,6 +4092,29 @@
         "wind_speed_10m": 12.3,
         "precipitation": 0.0,
         "temperature_2m": 66.7
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
+      "cfbd_game_id": "401636918",
+      "year": 2024,
+      "kickoff_utc": "2024-11-09T17:00:00+00:00",
+      "home_team": "Cincinnati",
+      "away_team": "West Virginia",
+      "home_points": 24,
+      "away_points": 31,
+      "venue_id": 3854,
+      "stadium": "Nippert Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2024-11-09T17:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 10.6,
+        "precipitation": 0.0,
+        "temperature_2m": 55.4
       },
       "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
       "weather_training_valid": true,
@@ -4306,6 +4467,29 @@
       "production_eligible": false
     },
     {
+      "cfbd_game_id": "401641013",
+      "year": 2024,
+      "kickoff_utc": "2024-11-16T17:00:00+00:00",
+      "home_team": "Western Kentucky",
+      "away_team": "Louisiana Tech",
+      "home_points": 7,
+      "away_points": 12,
+      "venue_id": 3796,
+      "stadium": "Houchens Industries-L.T. Smith Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2024-11-16T17:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 6.5,
+        "precipitation": 0.0,
+        "temperature_2m": 50.7
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
       "cfbd_game_id": "401644769",
       "year": 2024,
       "kickoff_utc": "2024-11-20T00:00:00+00:00",
@@ -4644,6 +4828,29 @@
         "wind_speed_10m": 11.1,
         "precipitation": 0.0,
         "temperature_2m": 55.2
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
+      "cfbd_game_id": "401641005",
+      "year": 2024,
+      "kickoff_utc": "2024-11-23T17:00:00+00:00",
+      "home_team": "Jacksonville State",
+      "away_team": "Sam Houston",
+      "home_points": 21,
+      "away_points": 11,
+      "venue_id": 3662,
+      "stadium": "AmFirst Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2024-11-23T17:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 6.0,
+        "precipitation": 0.0,
+        "temperature_2m": 49.5
       },
       "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
       "weather_training_valid": true,
@@ -7319,6 +7526,29 @@
       "production_eligible": false
     },
     {
+      "cfbd_game_id": "401752841",
+      "year": 2025,
+      "kickoff_utc": "2025-09-20T19:00:00+00:00",
+      "home_team": "Oregon",
+      "away_team": "Oregon State",
+      "home_points": 41,
+      "away_points": 7,
+      "venue_id": 3626,
+      "stadium": "Autzen Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2025-09-20T19:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 4.5,
+        "precipitation": 0.0,
+        "temperature_2m": 67.7
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
       "cfbd_game_id": "401762471",
       "year": 2025,
       "kickoff_utc": "2025-09-25T23:30:00+00:00",
@@ -7657,6 +7887,29 @@
         "wind_speed_10m": 7.7,
         "precipitation": 0.0,
         "temperature_2m": 78.5
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
+      "cfbd_game_id": "401761614",
+      "year": 2025,
+      "kickoff_utc": "2025-09-27T17:30:00+00:00",
+      "home_team": "James Madison",
+      "away_team": "Georgia Southern",
+      "home_points": 35,
+      "away_points": 10,
+      "venue_id": 3651,
+      "stadium": "Bridgeforth Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2025-09-27T17:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 5.7,
+        "precipitation": 0.0,
+        "temperature_2m": 67.4
       },
       "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
       "weather_training_valid": true,
@@ -8009,6 +8262,29 @@
       "production_eligible": false
     },
     {
+      "cfbd_game_id": "401762830",
+      "year": 2025,
+      "kickoff_utc": "2025-10-04T16:00:00+00:00",
+      "home_team": "Ball State",
+      "away_team": "Ohio",
+      "home_points": 20,
+      "away_points": 14,
+      "venue_id": 3919,
+      "stadium": "Scheumann Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2025-10-04T16:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 5.3,
+        "precipitation": 0.0,
+        "temperature_2m": 82.4
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
       "cfbd_game_id": "401757278",
       "year": 2025,
       "kickoff_utc": "2025-10-08T23:30:00+00:00",
@@ -8347,6 +8623,29 @@
         "wind_speed_10m": 1.3,
         "precipitation": 0.0,
         "temperature_2m": 65.2
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
+      "cfbd_game_id": "401756920",
+      "year": 2025,
+      "kickoff_utc": "2025-10-11T16:00:00+00:00",
+      "home_team": "Oklahoma State",
+      "away_team": "Houston",
+      "home_points": 17,
+      "away_points": 39,
+      "venue_id": 3646,
+      "stadium": "Boone Pickens Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2025-10-11T16:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 5.1,
+        "precipitation": 0.0,
+        "temperature_2m": 78.6
       },
       "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
       "weather_training_valid": true,
@@ -8699,6 +8998,29 @@
       "production_eligible": false
     },
     {
+      "cfbd_game_id": "401756927",
+      "year": 2025,
+      "kickoff_utc": "2025-10-18T16:00:00+00:00",
+      "home_team": "TCU",
+      "away_team": "Baylor",
+      "home_points": 42,
+      "away_points": 36,
+      "venue_id": 3616,
+      "stadium": "Amon G. Carter Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2025-10-18T16:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 14.2,
+        "precipitation": 0.0,
+        "temperature_2m": 80.6
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
       "cfbd_game_id": "401757285",
       "year": 2025,
       "kickoff_utc": "2025-10-21T23:00:00+00:00",
@@ -9037,6 +9359,29 @@
         "wind_speed_10m": 5.3,
         "precipitation": 0.0,
         "temperature_2m": 58.3
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
+      "cfbd_game_id": "401756932",
+      "year": 2025,
+      "kickoff_utc": "2025-10-25T16:00:00+00:00",
+      "home_team": "Kansas",
+      "away_team": "Kansas State",
+      "home_points": 17,
+      "away_points": 42,
+      "venue_id": 3833,
+      "stadium": "Memorial Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2025-10-25T16:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 7.2,
+        "precipitation": 0.0,
+        "temperature_2m": 54.0
       },
       "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
       "weather_training_valid": true,
@@ -9734,6 +10079,29 @@
       "production_eligible": false
     },
     {
+      "cfbd_game_id": "401761647",
+      "year": 2025,
+      "kickoff_utc": "2025-11-08T17:00:00+00:00",
+      "home_team": "Arkansas State",
+      "away_team": "Southern Miss",
+      "home_points": 21,
+      "away_points": 27,
+      "venue_id": 3625,
+      "stadium": "Centennial Bank Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2025-11-08T17:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 2.9,
+        "precipitation": 0.0,
+        "temperature_2m": 64.6
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
       "cfbd_game_id": "401762856",
       "year": 2025,
       "kickoff_utc": "2025-11-12T00:30:00+00:00",
@@ -10072,6 +10440,29 @@
         "wind_speed_10m": 3.6,
         "precipitation": 0.0,
         "temperature_2m": 43.8
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
+      "cfbd_game_id": "401762507",
+      "year": 2025,
+      "kickoff_utc": "2025-11-15T17:00:00+00:00",
+      "home_team": "Charlotte",
+      "away_team": "UTSA",
+      "home_points": 7,
+      "away_points": 28,
+      "venue_id": 4418,
+      "stadium": "Jerry Richardson Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2025-11-15T17:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 9.8,
+        "precipitation": 0.0,
+        "temperature_2m": 71.0
       },
       "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
       "weather_training_valid": true,
@@ -12356,6 +12747,29 @@
       "production_eligible": false
     },
     {
+      "cfbd_game_id": "401858442",
+      "year": 2026,
+      "kickoff_utc": "2026-09-12T16:00:00+00:00",
+      "home_team": "Temple",
+      "away_team": "Penn State",
+      "home_points": 9,
+      "away_points": 27,
+      "venue_id": 3806,
+      "stadium": "Lincoln Financial Field",
+      "weather": {
+        "forecast_valid_hour_utc": "2026-09-12T16:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 7.3,
+        "precipitation": 0.0,
+        "temperature_2m": 78.4
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
       "cfbd_game_id": "401858225",
       "year": 2026,
       "kickoff_utc": "2026-09-17T23:30:00+00:00",
@@ -12694,6 +13108,29 @@
         "wind_speed_10m": 6.9,
         "precipitation": 0.0,
         "temperature_2m": 86.9
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
+      "cfbd_game_id": "401858460",
+      "year": 2026,
+      "kickoff_utc": "2026-09-19T16:30:00+00:00",
+      "home_team": "Wisconsin",
+      "away_team": "Eastern Michigan",
+      "home_points": 54,
+      "away_points": 10,
+      "venue_id": 347,
+      "stadium": "Camp Randall Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2026-09-19T16:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 8.7,
+        "precipitation": 0.0,
+        "temperature_2m": 64.6
       },
       "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
       "weather_training_valid": true,
@@ -13046,6 +13483,29 @@
       "production_eligible": false
     },
     {
+      "cfbd_game_id": "401866425",
+      "year": 2026,
+      "kickoff_utc": "2026-09-26T16:00:00+00:00",
+      "home_team": "Kent State",
+      "away_team": "Ball State",
+      "home_points": 26,
+      "away_points": 13,
+      "venue_id": 3696,
+      "stadium": "Dix Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2026-09-26T16:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 9.9,
+        "precipitation": 0.0,
+        "temperature_2m": 64.5
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
       "cfbd_game_id": "401871049",
       "year": 2026,
       "kickoff_utc": "2026-10-02T00:00:00+00:00",
@@ -13384,6 +13844,29 @@
         "wind_speed_10m": 14.4,
         "precipitation": 0.0,
         "temperature_2m": 57.3
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
+      "cfbd_game_id": "401862791",
+      "year": 2026,
+      "kickoff_utc": "2026-10-03T16:00:00+00:00",
+      "home_team": "Air Force",
+      "away_team": "Navy",
+      "home_points": 14,
+      "away_points": 9,
+      "venue_id": 3713,
+      "stadium": "Falcon Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2026-10-03T16:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 6.3,
+        "precipitation": 0.0,
+        "temperature_2m": 69.8
       },
       "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
       "weather_training_valid": true,
@@ -13736,6 +14219,29 @@
       "production_eligible": false
     },
     {
+      "cfbd_game_id": "401858260",
+      "year": 2026,
+      "kickoff_utc": "2026-10-10T16:00:00+00:00",
+      "home_team": "NC State",
+      "away_team": "Wake Forest",
+      "home_points": 14,
+      "away_points": 38,
+      "venue_id": 3670,
+      "stadium": "Carter-Finley Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2026-10-10T16:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 15.5,
+        "precipitation": 0.0,
+        "temperature_2m": 72.0
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
       "cfbd_game_id": "401871067",
       "year": 2026,
       "kickoff_utc": "2026-10-13T23:00:00+00:00",
@@ -14074,6 +14580,29 @@
         "wind_speed_10m": 16.1,
         "precipitation": 0.0,
         "temperature_2m": 62.0
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
+      "cfbd_game_id": "401858267",
+      "year": 2026,
+      "kickoff_utc": "2026-10-17T16:00:00+00:00",
+      "home_team": "Boston College",
+      "away_team": "Pittsburgh",
+      "home_points": 27,
+      "away_points": 21,
+      "venue_id": 3615,
+      "stadium": "Alumni Stadium (Chestnut Hill, MA)",
+      "weather": {
+        "forecast_valid_hour_utc": "2026-10-17T16:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 15.6,
+        "precipitation": 0.0,
+        "temperature_2m": 45.7
       },
       "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
       "weather_training_valid": true,
@@ -14426,6 +14955,29 @@
       "production_eligible": false
     },
     {
+      "cfbd_game_id": "401858270",
+      "year": 2026,
+      "kickoff_utc": "2026-10-24T16:00:00+00:00",
+      "home_team": "SMU",
+      "away_team": "California",
+      "home_points": 59,
+      "away_points": 20,
+      "venue_id": 3735,
+      "stadium": "Gerald J. Ford Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2026-10-24T16:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 2.9,
+        "precipitation": 0.0,
+        "temperature_2m": 74.2
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
       "cfbd_game_id": "401871071",
       "year": 2026,
       "kickoff_utc": "2026-10-27T23:00:00+00:00",
@@ -14764,6 +15316,29 @@
         "wind_speed_10m": 8.7,
         "precipitation": 0.0,
         "temperature_2m": 48.0
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
+      "cfbd_game_id": "401862816",
+      "year": 2026,
+      "kickoff_utc": "2026-10-31T16:00:00+00:00",
+      "home_team": "South Florida",
+      "away_team": "UAB",
+      "home_points": 30,
+      "away_points": 10,
+      "venue_id": 3886,
+      "stadium": "Raymond James Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2026-10-31T16:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 13.2,
+        "precipitation": 0.0,
+        "temperature_2m": 80.8
       },
       "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
       "weather_training_valid": true,
@@ -15116,6 +15691,29 @@
       "production_eligible": false
     },
     {
+      "cfbd_game_id": "401858292",
+      "year": 2026,
+      "kickoff_utc": "2026-11-07T17:00:00+00:00",
+      "home_team": "UConn",
+      "away_team": "North Carolina",
+      "home_points": 21,
+      "away_points": 38,
+      "venue_id": 3892,
+      "stadium": "Pratt & Whitney Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2026-11-07T17:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 4.1,
+        "precipitation": 0.0,
+        "temperature_2m": 64.2
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
       "cfbd_game_id": "401866458",
       "year": 2026,
       "kickoff_utc": "2026-11-11T00:00:00+00:00",
@@ -15431,6 +16029,52 @@
         "wind_speed_10m": 11.1,
         "precipitation": 0.0,
         "temperature_2m": 50.0
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
+      "cfbd_game_id": "401858301",
+      "year": 2026,
+      "kickoff_utc": "2026-11-14T17:00:00+00:00",
+      "home_team": "SMU",
+      "away_team": "Wake Forest",
+      "home_points": 7,
+      "away_points": 49,
+      "venue_id": 3735,
+      "stadium": "Gerald J. Ford Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2026-11-14T17:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 11.9,
+        "precipitation": 0.0,
+        "temperature_2m": 55.7
+      },
+      "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
+      "weather_training_valid": true,
+      "model_probability_adjusted": false,
+      "production_eligible": false
+    },
+    {
+      "cfbd_game_id": "401858520",
+      "year": 2026,
+      "kickoff_utc": "2026-11-14T17:00:00+00:00",
+      "home_team": "Maryland",
+      "away_team": "Wisconsin",
+      "home_points": 24,
+      "away_points": 21,
+      "venue_id": 3665,
+      "stadium": "SECU Stadium",
+      "weather": {
+        "forecast_valid_hour_utc": "2026-11-14T17:00:00+00:00",
+        "forecast_lead_hours": 24,
+        "forecast_origin": "Open-Meteo Previous Runs fixed 24h lead, not a hindsight reanalysis",
+        "wind_speed_10m": 13.3,
+        "precipitation": 0.0,
+        "temperature_2m": 44.8
       },
       "weather_source": "Open-Meteo Previous Runs fixed 24h forecast",
       "weather_training_valid": true,
