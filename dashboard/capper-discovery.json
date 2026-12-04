@@ -1,62 +1,138 @@
 {
   "schemaVersion": 2,
-  "updatedAtUTC": "2026-12-04T08:56:01.769436+00:00",
+  "updatedAtUTC": "2026-12-04T09:18:11.884131+00:00",
   "scanDateET": "2026-12-04",
   "scanHealth": "OK",
-  "lastSuccessfulSourceScanUTC": "2026-12-04T08:56:01.769436+00:00",
+  "lastSuccessfulSourceScanUTC": "2026-12-04T09:18:11.884131+00:00",
   "sourceStatus": [
     {
       "capperId": "koerner",
-      "provider": "BingNewsRSS",
+      "provider": "GoogleNewsRSS",
       "status": "OK",
-      "freshLeads": 0,
-      "checkedAtUTC": "2026-12-04T08:56:01.769436+00:00",
-      "errors": [
-        "GoogleNewsRSS:503"
-      ]
+      "freshLeads": 4,
+      "checkedAtUTC": "2026-12-04T09:18:11.884131+00:00",
+      "errors": []
     },
     {
       "capperId": "stuckey",
-      "provider": "BingNewsRSS",
+      "provider": "GoogleNewsRSS",
       "status": "OK",
-      "freshLeads": 0,
-      "checkedAtUTC": "2026-12-04T08:56:01.769436+00:00",
-      "errors": [
-        "GoogleNewsRSS:503"
-      ]
+      "freshLeads": 10,
+      "checkedAtUTC": "2026-12-04T09:18:11.884131+00:00",
+      "errors": []
     },
     {
       "capperId": "dellera",
-      "provider": "BingNewsRSS",
+      "provider": "GoogleNewsRSS",
       "status": "OK",
-      "freshLeads": 0,
-      "checkedAtUTC": "2026-12-04T08:56:01.769436+00:00",
-      "errors": [
-        "GoogleNewsRSS:503"
-      ]
+      "freshLeads": 6,
+      "checkedAtUTC": "2026-12-04T09:18:11.884131+00:00",
+      "errors": []
     },
     {
       "capperId": "cody",
-      "provider": "BingNewsRSS",
+      "provider": "GoogleNewsRSS",
       "status": "OK",
       "freshLeads": 0,
-      "checkedAtUTC": "2026-12-04T08:56:01.769436+00:00",
-      "errors": [
-        "GoogleNewsRSS:503"
-      ]
+      "checkedAtUTC": "2026-12-04T09:18:11.884131+00:00",
+      "errors": []
     },
     {
       "capperId": "zachcohen",
       "provider": "VSiN",
       "status": "OK",
       "freshLeads": 0,
-      "checkedAtUTC": "2026-12-04T08:56:01.769436+00:00",
+      "checkedAtUTC": "2026-12-04T09:18:11.884131+00:00",
       "errors": []
     }
   ],
-  "freshLeadsThisRun": 0,
-  "retainedRecentLeads": 12,
+  "freshLeadsThisRun": 20,
+  "retainedRecentLeads": 1,
   "leads": [
+    {
+      "capperId": "koerner",
+      "title": "Chiefs vs Rams Predictions, Odds, Picks, Props, Thursday Night Football Inactives - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQXg2V0JyWjQ4a0syQzBLNjBqdFM5QmFxTERjOGkyS2tkMHZsdzRlWUVGSllPTE1jVW5kVUxmVmdRM1hyalAyOG9fcE4xOVB0Tm9sYzgwRnBTWk5XOVFiRDN6YmczWk9ndk5zc2U4ZTYydllkVGJZNXZGWGcwM0RQbkhMdTlXTTlTUzVvT3VWeUNqOEQtejdhNGVHdlRRLTRGTFJnUHRUUUxKdEVYbl9BbU84dlZkdXh1SkFEN19TYThiVXZJVElHNUFqNkI?oc=5",
+      "published": "Fri, 04 Dec 2026 01:15:00 GMT",
+      "publishedAtUTC": "2026-12-04T01:15:00+00:00",
+      "sports": [
+        "NFL"
+      ],
+      "authorInHeadline": false,
+      "status": "AUTHOR_UNCONFIRMED",
+      "candidateBestBet": true,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-12-04T09:18:11.884131+00:00"
+    },
+    {
+      "capperId": "koerner",
+      "title": "Chiefs vs Rams Prediction, Pick, Odds for NFL Thursday Night Football on December 3 - Yahoo Sports",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ2N3XzB4YnRtX2JHeDJzd2ViQzlkdldmN19NOUNxNGtsVDdrdU1HcUYzVXdQT1NSWnNhQUR0c2hCY2h1b1pKMVNFbk5yTVA2QkNKR1hzaE1GM3JCdGJoQzZuNHI2dHFvRnRadllIRHJ0ZUNIQUJ6akF1TjN3MDg2bXl4S2d4RVRwalUzVE5WcjU?oc=5",
+      "published": "Thu, 03 Dec 2026 15:13:54 GMT",
+      "publishedAtUTC": "2026-12-03T15:13:54+00:00",
+      "sports": [
+        "NFL"
+      ],
+      "authorInHeadline": false,
+      "status": "AUTHOR_UNCONFIRMED",
+      "candidateBestBet": true,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-12-04T09:18:11.884131+00:00"
+    },
+    {
+      "capperId": "koerner",
+      "title": "Chiefs vs Rams Best Bets: 5 Props, Picks, TNF Predictions, Odds - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWjdhejYyb0RoOGdBQlZGZ1N4UF9TQUk4dm9wUWswU0VWSVZLaTEzYXY4aHh5OC1kZ1NLbGFRMUcxZXBvbVJ5OGVQNENWLW1udjB2YnF3XzF6Q1RXYjBfYU5Ya2tRVF92VmlLNzVJVWw2MHlfRUxLbFpzUVZZYnQxMnBydVVPVlZ6ZzhpM05fc01IRklvRHpYanlDSVoyYmVCM2dEMEVCRnEwcGZuaENVWXpWTGE?oc=5",
+      "published": "Fri, 04 Dec 2026 00:12:00 GMT",
+      "publishedAtUTC": "2026-12-04T00:12:00+00:00",
+      "sports": [
+        "NFL"
+      ],
+      "authorInHeadline": false,
+      "status": "AUTHOR_UNCONFIRMED",
+      "candidateBestBet": true,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-12-04T09:18:11.884131+00:00"
+    },
+    {
+      "capperId": "koerner",
+      "title": "NFL Betting Primer: Trends, Stats, Systems for Every Game - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMzNTQ25fZUFDNWFQd2poa3NIQlVWdGdkUkFaMnA2MVljTU8wZ240c3JCaW1FOFpoaTVhOVpteWl6dDZGWU1ybDBiZ2I1Zm5TVjJVejROaHBJQzQyTGRPOUdXRE1idjRlUDFiWkNDM1N2UHBwYjdSa2lUemM5eHp6Tld2RFdZMzg3V2YzbVBRYjlSQQ?oc=5",
+      "published": "Tue, 01 Dec 2026 12:34:00 GMT",
+      "publishedAtUTC": "2026-12-01T12:34:00+00:00",
+      "sports": [
+        "NFL"
+      ],
+      "authorInHeadline": false,
+      "status": "AUTHOR_UNCONFIRMED",
+      "candidateBestBet": false,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-12-04T09:18:11.884131+00:00"
+    },
     {
       "capperId": "stuckey",
       "title": "2026 College Football Conference Championship Betting Trends: Stats & Notes to Know for Week 14 - Action Network",
@@ -81,11 +157,14 @@
     },
     {
       "capperId": "stuckey",
-      "title": "Crystal Palace vs Chelsea Prediction, Pick, EPL Odds - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORHl0dEZqZkwxLUVlbEFxT3dSTnk5T05EOFVRQTA1c2tyQ1hrRWU2eFNDMEF3VGk1Q0hnQWo4azQ2YTV1SXZqSWFDRExGRVEtN0I0THFRRWJFd2pmUGl2WGJqODVCa0x5Y3gwUG1UWURoVDhvRHI0U0RZWDloSlVkQjNYWm42N3dYMG1kc0hzUmhxbUlJMkVLeG96d1pUVzJhQ1I3ajZrQWx1MjlsUnc?oc=5",
-      "published": "Wed, 02 Dec 2026 10:11:33 GMT",
-      "publishedAtUTC": "2026-12-02T10:11:33+00:00",
-      "sports": [],
+      "title": "College Basketball Best Bets: 3 NCAAB Picks for Thursday, Dec. 3 - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbTJNdDJPcVZLOEZQei13SjkyeXZnSXJXalRHcXN2QVl5V2oxbnVaTXplVHFiRjhpN25nM2VwS1hBT3BZU1d1U1lRaEhzUDBpaG5FUzM2QWR3OGVaMXc3bHptTXdpbFpvUEkwY0xWSkdDaHp1VGZqSEttaE1xMFBkcXhMR2J0UGNqdGZUSWlyT3lEUEtQTlc0M1FjUjNtN28?oc=5",
+      "published": "Thu, 03 Dec 2026 12:06:00 GMT",
+      "publishedAtUTC": "2026-12-03T12:06:00+00:00",
+      "sports": [
+        "NBA",
+        "NCAAB"
+      ],
       "authorInHeadline": false,
       "status": "AUTHOR_UNCONFIRMED",
       "candidateBestBet": true,
@@ -96,7 +175,92 @@
         "event start time",
         "reviewer approval"
       ],
-      "firstSeenUTC": "2026-12-03T16:05:32.499332+00:00"
+      "firstSeenUTC": "2026-12-04T09:18:11.884131+00:00"
+    },
+    {
+      "capperId": "stuckey",
+      "title": "College Football Predictions, Picks: Calabrese\u2019s 2026 Conference Championship Parlay - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOG9oOWROMnBhazA0dmxPb1MzbG5YZGdsN0xaSUF5NnNWNUkwTU9tT2M4eGo1RmUtajVySGJOX3dGRWpUYWlTUk5nZ2M3b09OdHprT0RVbm9xS1F5eHJTaGhCeW5pVGgySEZZV0VESGItN21UV29zNVQwN2FxYmY4d1ltUTgxUVZGZ20wZTl3X3lnYTZjODU2dl9IZ2luVVpON0x0azBqME9LNmtxMnA2b2o3akptQQ?oc=5",
+      "published": "Wed, 02 Dec 2026 16:19:00 GMT",
+      "publishedAtUTC": "2026-12-02T16:19:00+00:00",
+      "sports": [
+        "NFL",
+        "NCAAF"
+      ],
+      "authorInHeadline": false,
+      "status": "AUTHOR_UNCONFIRMED",
+      "candidateBestBet": true,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-12-04T09:18:11.884131+00:00"
+    },
+    {
+      "capperId": "stuckey",
+      "title": "NBA Player Props: 3 Picks for Thursday, Dec. 3 - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMlRMdXpUUkZEMENFYjVuNkRyc1FrakZVSnRjcWxVUkN1bzNhY29nY0lZVk5xQTBZN0gzVVpydHJRU2FoTG5Ea0dlaTJGNzN0Q19UOFJhU0dBRkZmdVZlcjdST011S21sX2lnaWN5ZzZOQkR4VnB5NlVMaVlnSVZoWTRMdFh5TW01ai1EMC1iSGxVUWI2d0tSSA?oc=5",
+      "published": "Thu, 03 Dec 2026 21:48:00 GMT",
+      "publishedAtUTC": "2026-12-03T21:48:00+00:00",
+      "sports": [
+        "NBA"
+      ],
+      "authorInHeadline": false,
+      "status": "AUTHOR_UNCONFIRMED",
+      "candidateBestBet": true,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-12-04T09:18:11.884131+00:00"
+    },
+    {
+      "capperId": "stuckey",
+      "title": "Chiefs vs Rams Best Bets: 5 Props, Picks, TNF Predictions, Odds - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWjdhejYyb0RoOGdBQlZGZ1N4UF9TQUk4dm9wUWswU0VWSVZLaTEzYXY4aHh5OC1kZ1NLbGFRMUcxZXBvbVJ5OGVQNENWLW1udjB2YnF3XzF6Q1RXYjBfYU5Ya2tRVF92VmlLNzVJVWw2MHlfRUxLbFpzUVZZYnQxMnBydVVPVlZ6ZzhpM05fc01IRklvRHpYanlDSVoyYmVCM2dEMEVCRnEwcGZuaENVWXpWTGE?oc=5",
+      "published": "Fri, 04 Dec 2026 00:12:00 GMT",
+      "publishedAtUTC": "2026-12-04T00:12:00+00:00",
+      "sports": [
+        "NFL"
+      ],
+      "authorInHeadline": false,
+      "status": "AUTHOR_UNCONFIRMED",
+      "candidateBestBet": true,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-12-04T09:18:11.884131+00:00"
+    },
+    {
+      "capperId": "stuckey",
+      "title": "Sharks vs Rangers Prediction, Picks, NHL Odds for Thursday, December 3 - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRUI3WEhoTFVtelY5S0w4bjk0Y2M5UzB4SEhrZnU2Q0UzSUhHbi0tMFZvY3Y3bWZUcGl6WVQyaDAycWFkLWh4TDdNemFjRnJPWnQwdnp0VDhKbVd6NVFhR2xjUm4tcnB4SHUwMHhKOUwtNmxKWTVrRlUtRTg0TV9HN3I3Yl9XMkdSNDc1Y3I2eWJlQm9hOE5nRHAzOFpyQW9uSUh1N2tETGh3RkNnS3VwLUdULTBaQQ?oc=5",
+      "published": "Thu, 03 Dec 2026 17:08:00 GMT",
+      "publishedAtUTC": "2026-12-03T17:08:00+00:00",
+      "sports": [
+        "NHL"
+      ],
+      "authorInHeadline": false,
+      "status": "AUTHOR_UNCONFIRMED",
+      "candidateBestBet": true,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-12-04T09:18:11.884131+00:00"
     },
     {
       "capperId": "stuckey",
@@ -296,6 +460,25 @@
       "authorInHeadline": false,
       "status": "AUTHOR_UNCONFIRMED",
       "candidateBestBet": false,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-12-03T16:05:32.499332+00:00"
+    },
+    {
+      "capperId": "stuckey",
+      "title": "Crystal Palace vs Chelsea Prediction, Pick, EPL Odds - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORHl0dEZqZkwxLUVlbEFxT3dSTnk5T05EOFVRQTA1c2tyQ1hrRWU2eFNDMEF3VGk1Q0hnQWo4azQ2YTV1SXZqSWFDRExGRVEtN0I0THFRRWJFd2pmUGl2WGJqODVCa0x5Y3gwUG1UWURoVDhvRHI0U0RZWDloSlVkQjNYWm42N3dYMG1kc0hzUmhxbUlJMkVLeG96d1pUVzJhQ1I3ajZrQWx1MjlsUnc?oc=5",
+      "published": "Wed, 02 Dec 2026 10:11:33 GMT",
+      "publishedAtUTC": "2026-12-02T10:11:33+00:00",
+      "sports": [],
+      "authorInHeadline": false,
+      "status": "AUTHOR_UNCONFIRMED",
+      "candidateBestBet": true,
       "reviewNeeded": [
         "verify actual author",
         "original pregame publication timestamp",
