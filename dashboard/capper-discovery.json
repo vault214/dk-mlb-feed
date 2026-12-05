@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
-  "updatedAtUTC": "2026-12-05T03:08:11.948045+00:00",
+  "updatedAtUTC": "2026-12-05T03:38:21.246561+00:00",
   "scanDateET": "2026-12-04",
   "scanHealth": "OK",
-  "lastSuccessfulSourceScanUTC": "2026-12-05T03:08:11.948045+00:00",
+  "lastSuccessfulSourceScanUTC": "2026-12-05T03:38:21.246561+00:00",
   "sourceStatus": [
     {
       "capperId": "koerner",
       "provider": "GoogleNewsRSS",
       "status": "OK",
-      "freshLeads": 4,
-      "checkedAtUTC": "2026-12-05T03:08:11.948045+00:00",
+      "freshLeads": 3,
+      "checkedAtUTC": "2026-12-05T03:38:21.246561+00:00",
       "errors": []
     },
     {
@@ -18,7 +18,7 @@
       "provider": "GoogleNewsRSS",
       "status": "OK",
       "freshLeads": 9,
-      "checkedAtUTC": "2026-12-05T03:08:11.948045+00:00",
+      "checkedAtUTC": "2026-12-05T03:38:21.246561+00:00",
       "errors": []
     },
     {
@@ -26,7 +26,7 @@
       "provider": "GoogleNewsRSS",
       "status": "OK",
       "freshLeads": 8,
-      "checkedAtUTC": "2026-12-05T03:08:11.948045+00:00",
+      "checkedAtUTC": "2026-12-05T03:38:21.246561+00:00",
       "errors": []
     },
     {
@@ -34,7 +34,7 @@
       "provider": "GoogleNewsRSS",
       "status": "OK",
       "freshLeads": 0,
-      "checkedAtUTC": "2026-12-05T03:08:11.948045+00:00",
+      "checkedAtUTC": "2026-12-05T03:38:21.246561+00:00",
       "errors": []
     },
     {
@@ -42,11 +42,11 @@
       "provider": "VSiN",
       "status": "OK",
       "freshLeads": 0,
-      "checkedAtUTC": "2026-12-05T03:08:11.948045+00:00",
+      "checkedAtUTC": "2026-12-05T03:38:21.246561+00:00",
       "errors": []
     }
   ],
-  "freshLeadsThisRun": 21,
+  "freshLeadsThisRun": 20,
   "retainedRecentLeads": 8,
   "leads": [
     {
@@ -69,27 +69,6 @@
         "reviewer approval"
       ],
       "firstSeenUTC": "2026-12-04T09:18:11.884131+00:00"
-    },
-    {
-      "capperId": "koerner",
-      "title": "2026 Live NFL Quarterback Power Rankings: Every QB\u2019s Value Against the Spread - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcHZURGtyOW92OVk5ZXBJNVBUY1BGdzJEMEl0T0szZGZla0hjUnpMY28zeUEtNEpVWXpseWo3M19BR0tiLW9RcE9uTkVkbFNwdE1CM3BWVmwydzZjNmRTRGluYW16Tmp5SlBXZEtPTDBzYVhQSWdRbTNwQUhSaXRKdjBhZTlNcVRWQXJZQ0wxQVQ3OUNlWm80Vk0xUjV2eVJKaTVkWWRwRklMdHB3YXc?oc=5",
-      "published": "Wed, 02 Dec 2026 03:38:00 GMT",
-      "publishedAtUTC": "2026-12-02T03:38:00+00:00",
-      "sports": [
-        "NFL"
-      ],
-      "authorInHeadline": false,
-      "status": "AUTHOR_UNCONFIRMED",
-      "candidateBestBet": false,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-12-04T20:45:11.664731+00:00"
     },
     {
       "capperId": "koerner",
@@ -321,10 +300,10 @@
     },
     {
       "capperId": "dellera",
-      "title": "NBA Best Bets for 76ers vs Hawks, Spurs vs Mavericks (Friday, Dec. 4) - Action Network",
+      "title": "NBA Cup Quarterfinals Best Bets for Mavericks vs Spurs Tonight - Action Network",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX1NtYTBzS01QRlVxQ1JrR2NsV0ZMXzhyekJ0NVEtQ1FhQkVTaGVWOC1lYm1TcnFidFZvMXlFS1J1WW0yT0JsQ1JETkhDckZpdTQtOEhvcWV2NXJ4Z3VZUUYyVXFuWkJrcFROZDF2NV9WS2hTeWNrcVNVU0JMd1kxTWRadEVPYnBleFVzWm1iUHk3SzlFMVA1M2hCRmZJWjRaa0hLOUlqQk1UcV9mdmNicTVkVjlqYkFGTFhwVEROd05IUQ?oc=5",
-      "published": "Fri, 04 Dec 2026 21:53:00 GMT",
-      "publishedAtUTC": "2026-12-04T21:53:00+00:00",
+      "published": "Sat, 05 Dec 2026 01:19:00 GMT",
+      "publishedAtUTC": "2026-12-05T01:19:00+00:00",
       "sports": [
         "NBA"
       ],
