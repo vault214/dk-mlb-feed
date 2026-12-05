@@ -1,32 +1,32 @@
 {
   "schemaVersion": 2,
-  "updatedAtUTC": "2026-12-05T03:38:21.246561+00:00",
-  "scanDateET": "2026-12-04",
+  "updatedAtUTC": "2026-12-05T20:24:44.281055+00:00",
+  "scanDateET": "2026-12-05",
   "scanHealth": "OK",
-  "lastSuccessfulSourceScanUTC": "2026-12-05T03:38:21.246561+00:00",
+  "lastSuccessfulSourceScanUTC": "2026-12-05T20:24:44.281055+00:00",
   "sourceStatus": [
     {
       "capperId": "koerner",
       "provider": "GoogleNewsRSS",
       "status": "OK",
       "freshLeads": 3,
-      "checkedAtUTC": "2026-12-05T03:38:21.246561+00:00",
+      "checkedAtUTC": "2026-12-05T20:24:44.281055+00:00",
       "errors": []
     },
     {
       "capperId": "stuckey",
       "provider": "GoogleNewsRSS",
       "status": "OK",
-      "freshLeads": 9,
-      "checkedAtUTC": "2026-12-05T03:38:21.246561+00:00",
+      "freshLeads": 8,
+      "checkedAtUTC": "2026-12-05T20:24:44.281055+00:00",
       "errors": []
     },
     {
       "capperId": "dellera",
       "provider": "GoogleNewsRSS",
       "status": "OK",
-      "freshLeads": 8,
-      "checkedAtUTC": "2026-12-05T03:38:21.246561+00:00",
+      "freshLeads": 6,
+      "checkedAtUTC": "2026-12-05T20:24:44.281055+00:00",
       "errors": []
     },
     {
@@ -34,7 +34,7 @@
       "provider": "GoogleNewsRSS",
       "status": "OK",
       "freshLeads": 0,
-      "checkedAtUTC": "2026-12-05T03:38:21.246561+00:00",
+      "checkedAtUTC": "2026-12-05T20:24:44.281055+00:00",
       "errors": []
     },
     {
@@ -42,12 +42,12 @@
       "provider": "VSiN",
       "status": "OK",
       "freshLeads": 0,
-      "checkedAtUTC": "2026-12-05T03:38:21.246561+00:00",
+      "checkedAtUTC": "2026-12-05T20:24:44.281055+00:00",
       "errors": []
     }
   ],
-  "freshLeadsThisRun": 20,
-  "retainedRecentLeads": 8,
+  "freshLeadsThisRun": 17,
+  "retainedRecentLeads": 10,
   "leads": [
     {
       "capperId": "koerner",
@@ -114,6 +114,50 @@
     },
     {
       "capperId": "stuckey",
+      "title": "College Football Predictions, Picks: Stuckey's Saturday Conference Championship Best Bets - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOC11a2V1YUJUOXl4T21zbTFoN2VfcGIwZHAwTEt5Qy1GRThKeEdCb1oteFdHREh5dWlYa0JYa3cxcm5fdHhqZkp6WGtuUlVGWTBmTmttMTdBRDJ3a2dhM2wyXzRkSmN6ckhCcDBicmpRdTl3WGkzd2J4aTJKc3I2ZkpvOXVNV1VQbzFHSDF5XzBPSi12bWc3Ql8yakN5NnBPWjJiU0lDdnBkZEJBZWszMDRkNHNncHBEd0FKUlZ5VXhfNENwLW9V?oc=5",
+      "published": "Sat, 05 Dec 2026 11:06:00 GMT",
+      "publishedAtUTC": "2026-12-05T11:06:00+00:00",
+      "sports": [
+        "NFL",
+        "NCAAF"
+      ],
+      "authorInHeadline": true,
+      "status": "UNVERIFIED_DISCOVERY_ONLY",
+      "candidateBestBet": true,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-12-05T20:24:44.281055+00:00"
+    },
+    {
+      "capperId": "stuckey",
+      "title": "College Football Picks, Best Bets: 4 Predictions for Saturday\u2019s Conference Championship Games - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdE1zY2NQRW1DNzk2Q2cza0kzQnJSa2VHNjNsWDYzUi1vVnZKeEY1V3dIOUZTX0R3TlRCcm1BQVNyZ3hVUktBWWNnY1hMczMxUHZ3bjM0bkJwOXRVZE8tUDdVZHpTamZTNDZZZjl3N2pwZnp5Z2x4WmZWSGxoc09VWGFIZkxHUmtaZ2NxQS1fSzA4R2d6aWpudEREWlh3dGNMU3hfUm5tY0pPQ1NLZWhjdXItNTVLOV92TmRjQXpLYktSdjhxcUVBcmtR?oc=5",
+      "published": "Sat, 05 Dec 2026 10:31:00 GMT",
+      "publishedAtUTC": "2026-12-05T10:31:00+00:00",
+      "sports": [
+        "NFL",
+        "NCAAF"
+      ],
+      "authorInHeadline": false,
+      "status": "AUTHOR_UNCONFIRMED",
+      "candidateBestBet": true,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-12-05T20:24:44.281055+00:00"
+    },
+    {
+      "capperId": "stuckey",
       "title": "2026 College Football Conference Championship Picks: Stuckey's Best Bets for Friday, Dec. 4 - Action Network",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYUkyNnpETUFwckYtbk1wWmpteXRIc3lucWl0akZGRVlMMWk3bDdHUlZuekFrZXRUam1BYUFITG5yVkhRN0txVkttR3F0eW52eFJhbzQ5UUNvemJ0VF9QZnpKU0V2SHVRUm1wVFBNWm44WUptR3NrQUVXSVAycXg0SzdnYkI4TWp3dDdqUHpQMmNMemY1cHNQTTdrbEhoS2hxNmtLNEpfSVowVTE5aV96ZHV2OU0tYlFDWXc?oc=5",
       "published": "Fri, 04 Dec 2026 13:55:00 GMT",
@@ -133,6 +177,28 @@
         "reviewer approval"
       ],
       "firstSeenUTC": "2026-12-04T20:45:11.664731+00:00"
+    },
+    {
+      "capperId": "stuckey",
+      "title": "College Football Moneyline Underdogs: Our Conference Championship Picks for Saturday, Dec. 5 - Yahoo Sports",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY0l3UWthYW5QcWZCZG9sVnkyUDF3dHBmdmxzRWY5ZU5EZy1NYUVQVFp6azJKR1FxQVZmajFPd2tHb2hiendMcHlMZE1wbjJZSm1VdDg2ZDRnQVpkbVctb1RILXV6YUpndWR6SFR6czBJOG5MX3ZHazdqemI4bXBmYnZ4aTFMRU10Yml0eVhTNTRKZWo3dE9LR2FRbHJzZmhSOG54QURIYw?oc=5",
+      "published": "Sat, 05 Dec 2026 11:10:15 GMT",
+      "publishedAtUTC": "2026-12-05T11:10:15+00:00",
+      "sports": [
+        "NFL",
+        "NCAAF"
+      ],
+      "authorInHeadline": false,
+      "status": "AUTHOR_UNCONFIRMED",
+      "candidateBestBet": true,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-12-05T20:24:44.281055+00:00"
     },
     {
       "capperId": "stuckey",
@@ -158,25 +224,6 @@
     },
     {
       "capperId": "stuckey",
-      "title": "Texas Tech vs Utah Prediction, Odds, Picks, Time \u2014 12/4 - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOE1ydzlaaEtnZ3V6Mnp3X3F2ejFIeFZOdkl3ZC15eGZZR0ZBRnpiRmlfbjI4UTJSZXM2SjlvVnFCaHBLTTl0N3U4WEZkZElvUnVvaXdLLTR6cVpBZjEwRkpyLXREanh6b3NURkg3bGNoaHNTZGQxbXRVZHF6N1ZSWTR3dU1abVZtbC1HSWZqSmdJanRqVWptZ0dIRHZpNFpncXZpZWVvNjVDOUNFNzR1TnJDWWdmM3YyQWNVMlByWEVjUFE?oc=5",
-      "published": "Fri, 04 Dec 2026 23:42:00 GMT",
-      "publishedAtUTC": "2026-12-04T23:42:00+00:00",
-      "sports": [],
-      "authorInHeadline": false,
-      "status": "AUTHOR_UNCONFIRMED",
-      "candidateBestBet": true,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-12-04T20:45:11.664731+00:00"
-    },
-    {
-      "capperId": "stuckey",
       "title": "College Football Picks, Best Bets: Our Conference Championship Predictions for Friday, Dec. 4 - Action Network",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNei14QzdQVERyTHpJb0wxZUMxYW5KSUJjdkNRRzhJU3ZPWTNuS21LR2h6QTFfYk16Tm9qdzRSX05VUDhtOF9hbmtOSkw5TGp0RnhrVDVxNnQ0NnY1VFBXWVBjbWRNM0lETGdjcG45MTJsd2NnMTYzcmlibUM5dS1peVpodHdQVEJiUmZObEIxbF95QXZHN0MtS002NUNlc1FzRHBoSFJQOUp0WEg2Vl9hNC1fR1dRZUlnNEE?oc=5",
       "published": "Fri, 04 Dec 2026 10:06:00 GMT",
@@ -185,25 +232,6 @@
         "NFL",
         "NCAAF"
       ],
-      "authorInHeadline": false,
-      "status": "AUTHOR_UNCONFIRMED",
-      "candidateBestBet": true,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-12-04T20:45:11.664731+00:00"
-    },
-    {
-      "capperId": "stuckey",
-      "title": "Utah vs. Texas Tech Odds, Picks, Predictions: 3 Best Bets for 2026 Big 12 Championship - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcHpuV2Q3dHpCN3JYN1lzTUdJMDRjWlZvZExMaFhjQWNYX1BYX3F3cDlnR25fQVVlM2J2Z0ZIRDRMdGREa2lDTm50T3NzUjB5ZFAwYU9fMVEzYjNyeWxPOTB5MUtiZ2RfUDZGY0pRbEluOWRwc25QdHdXamhiZXBOcERvcUlHRDJIZHRoUWJZd0FadzktUzc5SWpqb0NuS21HYi1PMmlZeE9sOWhmc3lxaXhZTVZDS1dkRnVITXd5M2NtaTNVaFNtaUl0R1hzQ2NZRmFoNlA4VXlGdw?oc=5",
-      "published": "Sat, 05 Dec 2026 00:10:00 GMT",
-      "publishedAtUTC": "2026-12-05T00:10:00+00:00",
-      "sports": [],
       "authorInHeadline": false,
       "status": "AUTHOR_UNCONFIRMED",
       "candidateBestBet": true,
@@ -237,10 +265,10 @@
     },
     {
       "capperId": "stuckey",
-      "title": "Louisiana Tech vs Georgia Southern Prediction, Odds, Time: 2026 Sun Belt Championship Picks - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUFhvYTN5VExLTS1yb0hYblpWV3YxQWF3dzF1Q0swZGJrX01pWjFpb3lzcXJOcUtMa09pcUlxVnhfeTZmMHhQamlBdmdKcUM2aHFPQVE2NzdyT2JudEwtSVdlNVppQ1U3RDFaN1J4UmlueEg1RXljeWo5TlpaUzJwMGNvNS1QTnBQQWJrbjZDdU9BSEFIVnlTMUxJVjZjWG9DZUdxZ1NzN2diUTgtNE5FVFhBbldZSVF3azNnU0RZa2I5Sm9xdDRNLTBDdWgzVE5QUDY1RHRCNzc5UQ?oc=5",
-      "published": "Fri, 04 Dec 2026 23:05:00 GMT",
-      "publishedAtUTC": "2026-12-04T23:05:00+00:00",
+      "title": "Utah vs. Texas Tech Odds, Picks, Predictions: 3 Best Bets for 2026 Big 12 Championship - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcHpuV2Q3dHpCN3JYN1lzTUdJMDRjWlZvZExMaFhjQWNYX1BYX3F3cDlnR25fQVVlM2J2Z0ZIRDRMdGREa2lDTm50T3NzUjB5ZFAwYU9fMVEzYjNyeWxPOTB5MUtiZ2RfUDZGY0pRbEluOWRwc25QdHdXamhiZXBOcERvcUlHRDJIZHRoUWJZd0FadzktUzc5SWpqb0NuS21HYi1PMmlZeE9sOWhmc3lxaXhZTVZDS1dkRnVITXd5M2NtaTNVaFNtaUl0R1hzQ2NZRmFoNlA4VXlGdw?oc=5",
+      "published": "Sat, 05 Dec 2026 00:10:00 GMT",
+      "publishedAtUTC": "2026-12-05T00:10:00+00:00",
       "sports": [],
       "authorInHeadline": false,
       "status": "AUTHOR_UNCONFIRMED",
@@ -253,50 +281,6 @@
         "reviewer approval"
       ],
       "firstSeenUTC": "2026-12-04T20:45:11.664731+00:00"
-    },
-    {
-      "capperId": "stuckey",
-      "title": "College Football Parlays, Exotics: 3 Picks for Big 12 Championship Bet, Overtime Round Robin, More - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdGxOVUYwbDdvMDdMSENDQmdkVFMxM2RGa2ZfaEdLVUhxQXM1UTdPbXdfcmVGZ0dCU1laa1hUYmZBOGhEN0N6Qjd6VW1USWQyeDZpWE5wZ1oxTzVJM1BwT0hMM3FpekJHS0JlaExTVEhaeFdwZ1BhMWh6S3RDM2RsS3o0RnlMRzNjRDJEblZqVl92YlpndlVYb2lIY3BHcFN0R0R5bVpNczNDcjQwc0Naemp6OEdNNHZxbWNXTA?oc=5",
-      "published": "Fri, 04 Dec 2026 16:49:00 GMT",
-      "publishedAtUTC": "2026-12-04T16:49:00+00:00",
-      "sports": [
-        "NFL",
-        "NCAAF"
-      ],
-      "authorInHeadline": false,
-      "status": "AUTHOR_UNCONFIRMED",
-      "candidateBestBet": true,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-12-04T20:45:11.664731+00:00"
-    },
-    {
-      "capperId": "stuckey",
-      "title": "College Football Predictions, Picks: Calabrese\u2019s 2026 Conference Championship Parlay - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOG9oOWROMnBhazA0dmxPb1MzbG5YZGdsN0xaSUF5NnNWNUkwTU9tT2M4eGo1RmUtajVySGJOX3dGRWpUYWlTUk5nZ2M3b09OdHprT0RVbm9xS1F5eHJTaGhCeW5pVGgySEZZV0VESGItN21UV29zNVQwN2FxYmY4d1ltUTgxUVZGZ20wZTl3X3lnYTZjODU2dl9IZ2luVVpON0x0azBqME9LNmtxMnA2b2o3akptQQ?oc=5",
-      "published": "Wed, 02 Dec 2026 16:19:00 GMT",
-      "publishedAtUTC": "2026-12-02T16:19:00+00:00",
-      "sports": [
-        "NFL",
-        "NCAAF"
-      ],
-      "authorInHeadline": false,
-      "status": "AUTHOR_UNCONFIRMED",
-      "candidateBestBet": true,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-12-04T09:18:11.884131+00:00"
     },
     {
       "capperId": "dellera",
@@ -318,6 +302,27 @@
         "reviewer approval"
       ],
       "firstSeenUTC": "2026-12-04T20:45:11.664731+00:00"
+    },
+    {
+      "capperId": "dellera",
+      "title": "NBA Best Bets for Pistons vs Celtics, Blazers vs Grizzlies on Saturday, December 5 - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeHNpYk1HbDc5YXJCdVFGcGVEbGFiUzJYbXN1c2ZKZkY3UkJLbEtweWx4Sk1ma3pSTjVFazFYb0dHMnEzYXpwQlhXMFF3ZEh2ZVZHNk5uUzJGZVNpNTh2RWJZa3FhREFYRlVVY2JCRGF5cURJejRqLU5rTDQyUUt3TG5yUlk5LW1aS1JzbUZQS2RlX3RidlVhRWgtdkxXRkZRMjIwVWk4OXVzZWZPQjVoTFlKNnM?oc=5",
+      "published": "Sat, 05 Dec 2026 15:58:00 GMT",
+      "publishedAtUTC": "2026-12-05T15:58:00+00:00",
+      "sports": [
+        "NBA"
+      ],
+      "authorInHeadline": false,
+      "status": "AUTHOR_UNCONFIRMED",
+      "candidateBestBet": true,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-12-05T20:24:44.281055+00:00"
     },
     {
       "capperId": "dellera",
@@ -363,8 +368,8 @@
       "capperId": "dellera",
       "title": "Spurs vs. Mavericks Odds & Betting Predictions December 5, 2026 - Action Network",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeDVHcFhoRjF1S05zU190Nm8zLWRrZmFNaFBMNkVyLVR5R0JkOG5wZmVVa1dsZXd0NE9BTkU1M1FUcWRjSFlNaGdGSWFqY0pPVXdDc0Vjd1dnYzhlWUlnMG9FU1JuMl9GSEZQVDFqaFp5ZHBwZFBWT3MzaFJXcXZwUEhxam1zRWJOS25fWWhFaTJ1QQ?oc=5",
-      "published": "Sat, 05 Dec 2026 01:13:01 GMT",
-      "publishedAtUTC": "2026-12-05T01:13:01+00:00",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "publishedAtUTC": "2026-12-04T08:00:00+00:00",
       "sports": [],
       "authorInHeadline": false,
       "status": "AUTHOR_UNCONFIRMED",
@@ -377,46 +382,6 @@
         "reviewer approval"
       ],
       "firstSeenUTC": "2026-12-05T03:08:11.948045+00:00"
-    },
-    {
-      "capperId": "dellera",
-      "title": "Hornets vs. Celtics Odds & Betting Predictions December 3, 2026 - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ3JIdU5leWczZnlYX1ZKa2VMRVI0QWxnekdISVdMNW1zRG9GeHJaX3ZEWkIxUlY1UW1sRlJhR2pqTlF0Y2VCM19ReUVoTlJoOUhxU1BzMFpLV090OHE4UlRBUUlMd3FXZlFuQm90dTZXTGpTQXpXc1lIOEFvbXZUSFdwZUdLT0dFbWQ5cmJNTXBkdw?oc=5",
-      "published": "Thu, 03 Dec 2026 11:33:33 GMT",
-      "publishedAtUTC": "2026-12-03T11:33:33+00:00",
-      "sports": [
-        "NBA"
-      ],
-      "authorInHeadline": false,
-      "status": "AUTHOR_UNCONFIRMED",
-      "candidateBestBet": false,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-12-03T16:05:32.499332+00:00"
-    },
-    {
-      "capperId": "dellera",
-      "title": "Timberwolves vs. Trail Blazers Odds & Betting Predictions December 2, 2026 - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT3EwMlRKZUFJdUJRS2VKZzQ3eU5Od3Job0s2TjNGSEd4cTZxTzB0QVdZelc2cE9KRERsWG9DR2M4OFVqMUlDZktQX2prdjkwVzJuNDE3ZmtWNFhmaUhjSUJ4dFBIa0xkYU5WQmtWTUFTc2lNanZnakM1RXNwVGVOUHlvbjY4RC1NcHJiejJQb2hMNUd4Y3dpRlppNkd0clhu?oc=5",
-      "published": "Wed, 02 Dec 2026 10:36:05 GMT",
-      "publishedAtUTC": "2026-12-02T10:36:05+00:00",
-      "sports": [],
-      "authorInHeadline": false,
-      "status": "AUTHOR_UNCONFIRMED",
-      "candidateBestBet": false,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-12-03T16:05:32.499332+00:00"
     },
     {
       "capperId": "dellera",
@@ -440,12 +405,74 @@
       "firstSeenUTC": "2026-12-03T16:05:32.499332+00:00"
     },
     {
-      "capperId": "dellera",
-      "title": "Nets vs. Thunder Odds & Betting Predictions December 3, 2026 - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdEVYc2s0TXlqVHh1TV9zZWhSZ3NqQ2hJdVAtOUE2N1Y2Zjh3YUptLS15UERFNmtKUnRPRFhQaGc3WHBmRDFPTl9Qb1JlWW9vRXoyNGZZNUhRMjN0RmsyMWRiekxENlNPVWRNMUlRM2NGYnVWcWUzSnVMdno1a1JaSHpKWXhpeXdjVmVMa2RR?oc=5",
-      "published": "Wed, 02 Dec 2026 08:41:30 GMT",
-      "publishedAtUTC": "2026-12-02T08:41:30+00:00",
+      "capperId": "stuckey",
+      "title": "Texas Tech vs Utah Prediction, Odds, Picks, Time \u2014 12/4 - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOE1ydzlaaEtnZ3V6Mnp3X3F2ejFIeFZOdkl3ZC15eGZZR0ZBRnpiRmlfbjI4UTJSZXM2SjlvVnFCaHBLTTl0N3U4WEZkZElvUnVvaXdLLTR6cVpBZjEwRkpyLXREanh6b3NURkg3bGNoaHNTZGQxbXRVZHF6N1ZSWTR3dU1abVZtbC1HSWZqSmdJanRqVWptZ0dIRHZpNFpncXZpZWVvNjVDOUNFNzR1TnJDWWdmM3YyQWNVMlByWEVjUFE?oc=5",
+      "published": "Fri, 04 Dec 2026 23:42:00 GMT",
+      "publishedAtUTC": "2026-12-04T23:42:00+00:00",
       "sports": [],
+      "authorInHeadline": false,
+      "status": "AUTHOR_UNCONFIRMED",
+      "candidateBestBet": true,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-12-04T20:45:11.664731+00:00"
+    },
+    {
+      "capperId": "stuckey",
+      "title": "Louisiana Tech vs Georgia Southern Prediction, Odds, Time: 2026 Sun Belt Championship Picks - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUFhvYTN5VExLTS1yb0hYblpWV3YxQWF3dzF1Q0swZGJrX01pWjFpb3lzcXJOcUtMa09pcUlxVnhfeTZmMHhQamlBdmdKcUM2aHFPQVE2NzdyT2JudEwtSVdlNVppQ1U3RDFaN1J4UmlueEg1RXljeWo5TlpaUzJwMGNvNS1QTnBQQWJrbjZDdU9BSEFIVnlTMUxJVjZjWG9DZUdxZ1NzN2diUTgtNE5FVFhBbldZSVF3azNnU0RZa2I5Sm9xdDRNLTBDdWgzVE5QUDY1RHRCNzc5UQ?oc=5",
+      "published": "Fri, 04 Dec 2026 23:05:00 GMT",
+      "publishedAtUTC": "2026-12-04T23:05:00+00:00",
+      "sports": [],
+      "authorInHeadline": false,
+      "status": "AUTHOR_UNCONFIRMED",
+      "candidateBestBet": true,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-12-04T20:45:11.664731+00:00"
+    },
+    {
+      "capperId": "stuckey",
+      "title": "College Football Parlays, Exotics: 3 Picks for Big 12 Championship Bet, Overtime Round Robin, More - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdGxOVUYwbDdvMDdMSENDQmdkVFMxM2RGa2ZfaEdLVUhxQXM1UTdPbXdfcmVGZ0dCU1laa1hUYmZBOGhEN0N6Qjd6VW1USWQyeDZpWE5wZ1oxTzVJM1BwT0hMM3FpekJHS0JlaExTVEhaeFdwZ1BhMWh6S3RDM2RsS3o0RnlMRzNjRDJEblZqVl92YlpndlVYb2lIY3BHcFN0R0R5bVpNczNDcjQwc0Naemp6OEdNNHZxbWNXTA?oc=5",
+      "published": "Fri, 04 Dec 2026 16:49:00 GMT",
+      "publishedAtUTC": "2026-12-04T16:49:00+00:00",
+      "sports": [
+        "NFL",
+        "NCAAF"
+      ],
+      "authorInHeadline": false,
+      "status": "AUTHOR_UNCONFIRMED",
+      "candidateBestBet": true,
+      "reviewNeeded": [
+        "verify actual author",
+        "original pregame publication timestamp",
+        "exact selection and quoted odds",
+        "event start time",
+        "reviewer approval"
+      ],
+      "firstSeenUTC": "2026-12-04T20:45:11.664731+00:00"
+    },
+    {
+      "capperId": "dellera",
+      "title": "Hornets vs. Celtics Odds & Betting Predictions December 3, 2026 - Action Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ3JIdU5leWczZnlYX1ZKa2VMRVI0QWxnekdISVdMNW1zRG9GeHJaX3ZEWkIxUlY1UW1sRlJhR2pqTlF0Y2VCM19ReUVoTlJoOUhxU1BzMFpLV090OHE4UlRBUUlMd3FXZlFuQm90dTZXTGpTQXpXc1lIOEFvbXZUSFdwZUdLT0dFbWQ5cmJNTXBkdw?oc=5",
+      "published": "Thu, 03 Dec 2026 11:33:33 GMT",
+      "publishedAtUTC": "2026-12-03T11:33:33+00:00",
+      "sports": [
+        "NBA"
+      ],
       "authorInHeadline": false,
       "status": "AUTHOR_UNCONFIRMED",
       "candidateBestBet": false,
@@ -583,46 +610,6 @@
         "reviewer approval"
       ],
       "firstSeenUTC": "2026-12-04T09:18:11.884131+00:00"
-    },
-    {
-      "capperId": "stuckey",
-      "title": "Manchester United vs Newcastle Prediction, Pick, Premier League Odds - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbThGdm9jaVptenY4cVR2RUgzYURmMVphZVRjRXJBWGg5ZjRLTjZjQWsxUVlHMlZfNFdKeGxMc3M3N2pfV1hlZGlNb1N0WU9ZMl9PMExubldRQ3NDOEZYVGo2QXdSQklaR1pxY3BoWDN1WVN1d0RvNG4weGVWUno1LXd2M1lZd2NFcHZXRlFzZGdVMEdlUzNuUTNGSEVnSkVqdnJSN3FWUlJEcjFOVG9WVU9LOWQ?oc=5",
-      "published": "Wed, 02 Dec 2026 20:15:00 GMT",
-      "publishedAtUTC": "2026-12-02T20:15:00+00:00",
-      "sports": [
-        "SOCCER"
-      ],
-      "authorInHeadline": false,
-      "status": "AUTHOR_UNCONFIRMED",
-      "candidateBestBet": true,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-12-03T16:05:32.499332+00:00"
-    },
-    {
-      "capperId": "stuckey",
-      "title": "Crystal Palace vs Chelsea Prediction, Pick, EPL Odds - Action Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORHl0dEZqZkwxLUVlbEFxT3dSTnk5T05EOFVRQTA1c2tyQ1hrRWU2eFNDMEF3VGk1Q0hnQWo4azQ2YTV1SXZqSWFDRExGRVEtN0I0THFRRWJFd2pmUGl2WGJqODVCa0x5Y3gwUG1UWURoVDhvRHI0U0RZWDloSlVkQjNYWm42N3dYMG1kc0hzUmhxbUlJMkVLeG96d1pUVzJhQ1I3ajZrQWx1MjlsUnc?oc=5",
-      "published": "Wed, 02 Dec 2026 10:11:33 GMT",
-      "publishedAtUTC": "2026-12-02T10:11:33+00:00",
-      "sports": [],
-      "authorInHeadline": false,
-      "status": "AUTHOR_UNCONFIRMED",
-      "candidateBestBet": true,
-      "reviewNeeded": [
-        "verify actual author",
-        "original pregame publication timestamp",
-        "exact selection and quoted odds",
-        "event start time",
-        "reviewer approval"
-      ],
-      "firstSeenUTC": "2026-12-03T16:05:32.499332+00:00"
     }
   ],
   "note": "Discovery is not automatic verification, even when source health is OK. No inferred bets. RSS providers may block requests."
