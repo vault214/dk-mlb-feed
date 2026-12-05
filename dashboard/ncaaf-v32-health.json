@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "capturedAtUTC": "2026-12-04T21:35:06.311872+00:00",
+  "capturedAtUTC": "2026-12-05T21:26:26.319486+00:00",
   "sport": "NCAAF",
   "status": "RESEARCH ONLY",
   "production_eligible": false,
@@ -8,11 +8,11 @@
   "calibration": {
     "training_games": 575,
     "calibration_games": 587,
-    "holdout_games": 540,
-    "holdout_brier": 0.210002,
-    "home_prior_brier": 0.24581,
-    "improvement": 0.035808,
-    "ece": 0.056211
+    "holdout_games": 547,
+    "holdout_brier": 0.209808,
+    "home_prior_brier": 0.2458,
+    "improvement": 0.035991,
+    "ece": 0.053789
   },
   "market_matching": {
     "status": "BOARD DATE STALE",
