@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "visibility": "public-sanitized",
   "note": "Model-only data. Actual Bet?, Matched Trade ID, bank transactions, account identifiers, dollar balances, and other private financial information are excluded.",
-  "updatedAt": "2026-12-05T16:19:37.532Z",
+  "updatedAt": "2026-12-05T16:20:51.839Z",
   "rows": [
     {
       "entryId": "NCAAF-PASS-2026-09-26-SATAM",
@@ -13501,9 +13501,9 @@
       "event": "Detroit Red Wings at Boston Bruins",
       "category": "Game winner, puck line and full-game total evaluation",
       "market": "KXNHLGAME-26DEC05DETBOS-BOS; KXNHLSPREAD-26DEC05DETBOS-BOS2; KXNHLTOTAL-26DEC05DETBOS-6",
-      "selection": "Best evaluated: Boston moneyline YES 61¢; Boston +1.5 and Over 5.5 also reviewed",
+      "selection": "Best evaluated: Boston moneyline YES 61¢; Boston +1.5 YES 38¢; Over 5.5 YES 55¢",
       "line": null,
-      "odds": "Direct Kalshi selected candidate ask 61¢; displayed depth 77,482.73 at complementary 39¢ NO bid",
+      "odds": "Boston ML YES 61¢ (depth 77,482.73); Boston +1.5 YES 38¢ (depth 20,119.26); Over 5.5 YES 55¢ (depth 24,371.19).",
       "breakEven": "61% ask-implied only; not model probability",
       "modelProbability": null,
       "edgePP": null,
@@ -13512,7 +13512,7 @@
       "result": "Research pass",
       "plUnits": null,
       "officialBankrollUnits": null,
-      "reason": "NHL-v3 non-staked candidate evaluation. Candidate board board_date_et=2026-11-23 stale; no board prices reused. DIRECT KALSHI PREGAME ASK observed 11:10 ET: exact active Boston game-winner YES 61¢ with displayed size 77,482.73; scheduled 1:00 PM ET. Also evaluated exact puck-line and total markets; no independent calibrated scoring probability. Boston goalie Jeremy Swayman confirmed; Detroit John Gibson only expected/projected, not confirmed. Missing independently verified prior-game opponent-adjusted 5v5 xG/shot quality, full injury/lineup state, goalie-quality shrinkage and validated goal model; Kalshi settlement boundary for OT/SO not sufficiently verified for a staked candidate. NHL-v2 official PASS — RESEARCH GATE; SHADOW RESEARCH PASS — no sufficiently testable, distinct rationale after these blockers. Historical shadow rules are heterogeneous and cannot be called a validated replica. NHL score-only baseline previously underperformed; v4 remains ineligible/research-only. No stake; no actual trade.",
+      "reason": "NHL-v3 non-staked candidate evaluation. Candidate board board_date_et=2026-11-23 stale; no board prices reused. DIRECT KALSHI PREGAME ASK observed 11:10 ET: exact active Boston game-winner YES 61¢ with displayed size 77,482.73; scheduled 1:00 PM ET. Also direct Kalshi asks observed 11:10 ET: Boston +1.5 spread YES 38¢ (displayed executable depth 20,119.26 at 62¢ complementary NO bid) and Over 5.5 YES 55¢ (depth 24,371.19 at 45¢ complementary NO bid); both active and ≤75¢. No independent calibrated scoring probability. Boston goalie Jeremy Swayman confirmed; Detroit John Gibson only expected/projected, not confirmed. Missing independently verified prior-game opponent-adjusted 5v5 xG/shot quality, full injury/lineup state, goalie-quality shrinkage and validated goal model; Kalshi settlement boundary for OT/SO not sufficiently verified for a staked candidate. NHL-v2 official PASS — RESEARCH GATE; SHADOW RESEARCH PASS — no sufficiently testable, distinct rationale after these blockers. Historical shadow rules are heterogeneous and cannot be called a validated replica. NHL score-only baseline previously underperformed; v4 remains ineligible/research-only. No stake; no actual trade.",
       "boardTimestampET": "2026-12-05 11:10 ET",
       "sourceRun": "Scheduled Saturday 11:00 AM ET sports-model run"
     },
