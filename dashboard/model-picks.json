@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "visibility": "public-sanitized",
   "note": "Model-only data. Actual Bet?, Matched Trade ID, bank transactions, account identifiers, dollar balances, and other private financial information are excluded.",
-  "updatedAt": "2026-12-05T16:17:12.773Z",
+  "updatedAt": "2026-12-05T16:19:37.532Z",
   "rows": [
     {
       "entryId": "NCAAF-PASS-2026-09-26-SATAM",
@@ -13464,7 +13464,7 @@
       "result": "Pending",
       "plUnits": null,
       "officialBankrollUnits": null,
-      "reason": "MINIMUM-ACTION — BELOW NORMAL EDGE BAR; PAPER ONLY. NBA candidate board board_date_et=2026-11-23 was stale; no stale price reused. DIRECT KALSHI PREGAME ASK: exact active Boston YES contract, 66¢, displayed executable depth 24,965.27 at complementary 34¢ NO bid, observed 11:10 ET; scheduled 7:30 PM ET. NBA official 5:45 AM ET injury report listed Detroit Cade Cunningham and Jalen Duren OUT; Boston had no report entry at capture. This supports availability context only; injury-adjusted minutes/usage/pace and independent calibrated win probability/net edge unavailable. Ask is not model probability. Selected ask ≤75¢. $1 paper risk at 66¢ gives $0.515152 gross win profit pre-fee (one contract costs 66¢, returns $1, 34¢ gross); fees unverified. v4 forward research eligibility remains false. No actual trade.",
+      "reason": "MINIMUM-ACTION — BELOW NORMAL EDGE BAR; PAPER ONLY. NBA candidate board board_date_et=2026-11-23 was stale; no stale price reused. DIRECT KALSHI PREGAME ASK: exact active Boston YES contract, 66¢, displayed executable depth 24,965.27 at complementary 34¢ NO bid, observed 11:10 ET; scheduled 7:30 PM ET. NBA official 11:00 AM ET injury report listed Detroit Cade Cunningham and Jalen Duren OUT; Boston had no report entry at capture. This supports availability context only; injury-adjusted minutes/usage/pace and independent calibrated win probability/net edge unavailable. Ask is not model probability. Selected ask ≤75¢. $1 paper risk at 66¢ gives $0.515152 gross win profit pre-fee (one contract costs 66¢, returns $1, 34¢ gross); fees unverified. v4 forward research eligibility remains false. No actual trade.",
       "boardTimestampET": "2026-12-05 11:10 ET",
       "sourceRun": "Scheduled Saturday 11:00 AM ET sports-model run"
     },
