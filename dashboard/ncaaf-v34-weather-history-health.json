@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "sport": "NCAAF",
-  "generatedAtUTC": "2026-12-04T21:36:31.847081+00:00",
+  "generatedAtUTC": "2026-12-05T21:27:17.535970+00:00",
   "status": "24-HOUR-AHEAD WEATHER HISTORY RESEARCH ONLY",
-  "outdoor_completed_fbs_fixture_candidates": 2625,
-  "archived_pregame_forecast_games": 729,
+  "outdoor_completed_fbs_fixture_candidates": 2630,
+  "archived_pregame_forecast_games": 757,
   "new_forecasts_archived": 28,
   "new_attempts": 30,
   "errors": {
